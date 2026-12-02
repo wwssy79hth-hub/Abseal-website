@@ -58,7 +58,7 @@ SERVICES = [
 <p>We work alongside some of Melbourne's leading glass replacement companies and strata management companies. Glaziers rely on us for safe, efficient access and quality sealing; strata managers rely on us to diagnose the problem, scope it clearly and see it through.</p>
 <p>Over thousands of glass replacement jobs across Australia, we've built deep working knowledge of glazing systems, curtain walls and facade construction — and the defects that are common to multi-level developments.</p>
 """,
-  gallery=[("job-12", "Curtain wall works"), ("job-04", "Glazing sealant replacement"), ("g-triangles", "NAB building, Docklands")],
+  gallery=[("job-04", "Broken glass make-safe: safety film applied to hold the glass together"), ("job-12", "Curtain wall works"), ("g-triangles", "NAB building, Docklands")],
   faq=[
    ("How much does window glass replacement cost?", "It depends mostly on getting to the glass. The size and type of glass (single, laminated, toughened or a double glazed unit), the frame and glazing system, how high it is and how the site can be accessed all change the price. We quote each job after seeing it, and quotes are obligation-free."),
    ("Do you replace double glazed units?", "Yes. Working with our glass replacement partners, we replace fogged or failed double glazed units (IGUs) and reseal them properly, including on upper levels by rope access."),
@@ -234,7 +234,7 @@ TOPICS = [
   eyebrow="Window leaks · Melbourne & Victoria",
   h1="Window leak <em>repairs</em>",
   lead="Water coming in around a window is one of the most common leaks we fix — and one of the most commonly misdiagnosed. We find out exactly why it's leaking, then fix it properly, inside and out.",
-  img=("job-04", "Two Abseal technicians on ropes replacing glazing sealant on a multi-level building", "50% 40%"),
+  img=("job-12", "Abseal technicians on ropes working on a curtain wall", "50% 40%"),
   body="""
 <h2>Why windows leak</h2>
 <ul class="ticks">
@@ -249,7 +249,7 @@ TOPICS = [
 <p>We inspect the window from inside and, by rope access, from outside — without scaffold. Once we've confirmed the cause, we carry out the right repair: cutting out and replacing failed sealant, resealing glazing, repairing hobs and flashings, or arranging <a href="/glass-replacement">glass replacement</a> where the unit itself has failed. We guarantee our work and workmanship.</p>
 <p>For apartment buildings, we can report back to the strata manager with photos and a clear scope, so the owners corporation can approve the work with confidence.</p>
 """,
-  gallery=[("job-12", "Curtain wall works"), ("job-08", "Inner-city facade sealing"), ("job-10", "CBD facade repairs")],
+  gallery=[("job-08", "Inner-city facade sealing"), ("job-10", "CBD facade repairs"), ("g-triangles", "NAB building, Docklands")],
   faq=[
    ("Can you fix a leaking window on a high-rise apartment?", "Yes. Our rope access teams reach windows on multi-level buildings from outside, without scaffold, to inspect and fix the source of the leak."),
    ("Will resealing the window fix the leak?", "Sometimes — but not always. If the water is coming through a failed hob, flashing or from higher up the building, resealing alone won't fix it. That's why we confirm the cause before we quote."),
