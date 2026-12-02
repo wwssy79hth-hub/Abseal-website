@@ -320,7 +320,7 @@ TOPICS = [
   eyebrow="Gutter leaks · Melbourne & Victoria",
   h1="Box gutter &amp; gutter <em>leak</em> repairs",
   lead="When a box gutter leaks, the water usually ends up inside the building, in ceilings, walls and tenancies. We find where it's getting out of the gutter and fix it properly, or replace the gutter if it's past repair.",
-  img=("job-07", "Abseal technicians working on a large roof canopy", "50% 45%"),
+  img=("stk-gutter-after", "New box gutter and capping flashing installed by rope access beside a glass atrium roof at 541 St Kilda Rd, Melbourne", "50% 62%"),
   body="""
 <h2>Why box gutters leak</h2>
 <ul class="ticks">
@@ -335,9 +335,22 @@ TOPICS = [
 <p>Many gutter leaks can be fixed by cutting out and resealing joints, sealing sumps and outlets, or lining the gutter with a membrane. Where a gutter has rusted through or was never built to cope, we remove it and install a new one. We'll tell you which makes sense and why, with photos.</p>
 <h2>Gutters that are hard to get to</h2>
 <p>Box gutters often sit between roofs, behind parapets or over glass canopies and footpaths. Our rope access teams can reach them without scaffold, including removing and replacing gutters above glazed canopies. We provide a SWMS for every job and can install and certify anchors where there are none. See <a href="/height-safety">height safety &amp; anchors</a>.</p>
+<h2>Case study: box gutter replacement over a glass roof, 541 St Kilda Rd</h2>
+<p>At 541 St Kilda Rd, Melbourne, a long box gutter runs between the building wall and a glazed atrium roof. It was full of silt and debris, holding water against its joints, and the steel outlet had rusted through. Getting a scaffold over the glass wasn't practical, so our team did the job on ropes.</p>
+<ul class="ticks">
+  <li><b>Out with the old</b>: we cleared the debris and removed the corroded gutter and outlet, working from anchors without loading the glass.</li>
+  <li><b>New gutter and outlet</b>: a new box gutter was installed and the new outlet sealed in.</li>
+  <li><b>Joints and flashings</b>: every lap and joint sealed, and a new capping flashing fixed and sealed to the wall.</li>
+</ul>
+<p>The photos below show the gutter before, the rust we found, and the finished work.</p>
 <p>Related: <a href="/roof-leak-repairs">roof leak repairs</a>, <a href="/skylight-leak-repairs">skylight repairs</a> and <a href="/waterproofing">waterproofing</a>.</p>
 """,
-  gallery=[("job-05", "AAMI Park roof works"), ("g-walkways", "Walkway & facade works"), ("svc-leaks", "Glazed roof leak works")],
+  gallery=[("stk-gutter-before", "Before: gutter full of debris", "50% 60%"),
+           ("stk-gutter-rust", "Rusted-out old outlet", "50% 45%"),
+           ("stk-gutter-ropes", "After: new gutter, on ropes", "50% 55%"),
+           ("stk-gutter-after", "After: the finished gutter run", "50% 60%"),
+           ("stk-gutter-outlet", "New outlet and corner, sealed", "45% 50%"),
+           ("stk-gutter-joint", "Gutter joint lapped and sealed", "50% 55%")],
   faq=[
    ("Why does our box gutter only leak in heavy rain?", "Often because the gutter, sump or outlet can't handle the volume. The water rises above the joints or spills over the back of the gutter into the building. An overflow, or a larger outlet, may be part of the fix."),
    ("Can a leaking box gutter be repaired or does it need replacing?", "Many can be repaired by resealing joints and outlets or lining the gutter. If it has rusted through or is undersized, replacement is usually the better long-term fix. We'll show you what we find."),
@@ -696,7 +709,7 @@ def service_page(s):
         faq_ld(s["faq"]),
     ]
     img, alt, pos = s["img"]
-    gallery = "".join(f'<figure>{img_tag(n, c, "50% 50%")}<figcaption>{html.escape(c)}</figcaption></figure>' for n, c in s["gallery"])
+    gallery = "".join(f'<figure>{img_tag(n, c, (p or ["50% 50%"])[0])}<figcaption>{html.escape(c)}</figcaption></figure>' for n, c, *p in s["gallery"])
     faq = "".join(f'      <details class="rv"><summary>{html.escape(q)}</summary><p>{html.escape(a)}</p></details>\n' for q, a in s["faq"])
     side_links = "".join(f'<li><a href="/{o["slug"]}">{html.escape(o["nav"])}</a></li>' for o in others)
     quote_link = f"/?service={qslug}#contact" if qslug else "/#contact"
