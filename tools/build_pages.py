@@ -216,7 +216,7 @@ SERVICES = [
 <h2>Trade skill on the ropes</h2>
 <p>Our technicians are qualified tradesmen first — trained in caulking and waterproofing before they're certified on the ropes. So you get finished work, not just access: <a href="/glass-replacement">glass replacement</a>, <a href="/leak-detection">leak rectification</a>, <a href="/caulking">caulking</a>, <a href="/waterproofing">waterproofing</a>, facade and render repairs, and general building maintenance at height.</p>
 """,
-  gallery=[("hero-swinburne", "Swinburne University facade"), ("g-latrobe", "La Trobe University"), ("g-shaft", "Stripping formwork and clearing a rear shaft")],
+  gallery=[("hero-swinburne", "Swinburne University facade"), ("g-latrobe", "La Trobe University"), ("g-shaft", "Stripping formwork and clearing a riser shaft")],
   faq=[
    ("Is rope access safe?", "Yes. Industrial rope access is a highly regulated method with an excellent safety record. Our team is IRATA-certified, the business is led by an IRATA Level 3 technician, and we prepare a SWMS for every job."),
    ("Is rope access cheaper than scaffold?", "On many multi-level jobs it is, because there's no scaffold to hire, erect and dismantle. For some jobs an EWP or scaffold is the better choice — we'll tell you honestly."),
