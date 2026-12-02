@@ -294,6 +294,7 @@ TOPICS = [
   <li><b>Cracked glass</b> — <a href="/glass-replacement">glass replacement</a> where a unit has failed.</li>
 </ul>
 <h2>Safe access, documented</h2>
+<p>See it in practice: our <a href="/projects/gilson-college">Gilson College glass atrium case study</a>.</p>
 <p>Where a skylight needs anchors for safe access, we can install, test and certify them — see <a href="/height-safety">height safety &amp; anchor certification</a>. Every job comes with a SWMS and clear reporting.</p>
 """,
   gallery=[("chad-barrel", "Chadstone: barrel-vault skylight leak repairs", "50% 42%", "Abseal technician resealing a curved barrel-vault skylight at Chadstone Shopping Centre"),
@@ -744,6 +745,38 @@ CASES = [
    ("Why use a tapered top hat under a box gutter?", "It packs the gutter up to a consistent fall, so water runs to the outlet instead of sitting against the joints."),
    ("Why does a long box gutter need an expansion joint?", "Metal gutters expand and contract with temperature. Over a long run, that movement can tear sealed joints unless an expansion joint takes it up."),
    ("Why use structural silicone where the gutter meets the glass?", "That joint has to stay bonded to glass through constant sun and movement. A structural glazing silicone is made for exactly that job."),
+  ]),
+ dict(slug="projects/gilson-college", parent="leak-detection", nav="Case study: Gilson College", case=True,
+  title="Glass Atrium Leak Repairs, Gilson College | Rope Access Recaulking | Abseal",
+  desc="Case study: a leaking sloped glass atrium at Gilson College, Victoria. Abseal recaulked the glazing by rope access, replacing the failing sealant with Dowsil 795, a UV-stable, durable silicone.",
+  eyebrow="Case study · Gilson College, Victoria",
+  h1="Glass atrium <em>leak</em> repairs",
+  lead="The large sloped glass atrium at Gilson College had several leaks. We recaulked the glazing on ropes, replacing the failing sealant with a silicone made to last in full sun.",
+  img=("gilson-ropes", "Abseal rope access technician in hi-vis working across the sloped glass atrium at Gilson College", "50% 35%"),
+  body="""
+<h2>The problem</h2>
+<p>Gilson College has a large sloped glass atrium: rows of glass panels set in glazing bars, running from the base wall up to the roofline. Several leaks were coming through the glazing. The sealant along the glazing bars and joints had broken down after years of direct sun and rain, and water was finding its way inside.</p>
+<h2>Why rope access</h2>
+<p>Setting up scaffold or EWPs across the whole sloped face would have been slow, costly and disruptive for the school. Instead we rigged ropes from the top of the atrium and worked our way down and across the glass, reaching every joint from the ropes.</p>
+<h2>What we did</h2>
+<ul class="ticks">
+  <li><b>Cut out the failing sealant</b> along the glazing bars and joints.</li>
+  <li><b>Prepared every joint</b> so the new sealant had clean, sound surfaces to bond to.</li>
+  <li><b>Recaulked with Dowsil 795</b>, a very UV-stable and durable silicone used for structural glazing and weatherproofing.</li>
+</ul>
+<h2>Why the sealant choice matters</h2>
+<p>Sloped glazing gets it worse than a vertical wall. It takes the full force of the sun all day, and rain runs straight down the joints instead of off them. A general-purpose sealant will crack and lose adhesion here within a few years. That's why we chose a high-performance glazing silicone built for UV exposure and movement. Choosing the wrong product is an expensive mistake on a glass roof, because you pay for access all over again.</p>
+<p>Related: <a href="/skylight-leak-repairs">skylight and atrium leaks</a>, <a href="/caulking">caulking &amp; sealant replacement</a> and the <a href="/projects/541-st-kilda-rd">541 St Kilda Rd case study</a>.</p>
+""",
+  gallery=[("gilson-recaulk", "Recaulking the glazing joints on ropes", "50% 40%", "Abseal technician on ropes recaulking glazing joints on the Gilson College atrium, with sealant gun and bucket"),
+           ("gilson-ropes", "Working across the sloped glass", "50% 35%", "Abseal rope access technician working across the sloped glass atrium at Gilson College"),
+           ("gilson-rigged", "Ropes rigged over the atrium", "50% 45%", "Ropes rigged from the top of the sloped glass atrium at Gilson College, with gear laid out on the lawn"),
+           ("gilson-atrium", "The sloped glass atrium", "50% 50%", "The sloped glass atrium at Gilson College with its glazing bars"),
+           ("gilson-atrium-2", "Glazing bars and joints along the atrium", "50% 50%", "Close view of the glazing bars and joints along the Gilson College atrium")],
+  faq=[
+   ("Can you recaulk a sloped glass roof without scaffold?", "Yes. We rig ropes from the top of the atrium and work down and across the glass on them, so there's no scaffold or EWP to set up across the whole face."),
+   ("What sealant did you use on the Gilson College atrium?", "Dowsil 795, a very UV-stable and durable silicone used for structural glazing and weatherproofing. It suits joints that take full sun and movement."),
+   ("Why do glass atriums leak?", "Usually because the sealant along the glazing bars and joints has broken down from UV and movement. Failed glazing seals, flashings at the top and bottom, and gutters can also be the cause, so we confirm the source first."),
   ]),
 ]
 
