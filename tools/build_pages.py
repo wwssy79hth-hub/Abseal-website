@@ -163,6 +163,7 @@ SERVICES = [
 </ul>
 <h2>Standards and reporting</h2>
 <p>Rope access and fall arrest anchors are certified to AS/NZS ISO 22846.2 and the AS/NZS 1891 series. You get clear reporting on what was inspected, what passed, and anything that needs attention — in a form your building manager or facility manager can act on.</p>
+<p>See it in practice: new anchors installed, tested and certified for contractors at <a href="/projects/northland-shopping-centre">Northland Shopping Centre</a>.</p>
 <p>Building or facility manager? Read our guides: <a href="/guides/roof-anchor-inspection">how often do roof anchors need inspecting?</a> and <a href="/guides/roof-anchor-certification-cost">how much does roof anchor certification cost?</a></p>
 """,
   gallery=[("hs-staticline-install", "New static line install: fitting the end anchor"),
@@ -294,7 +295,7 @@ TOPICS = [
   <li><b>Cracked glass</b> — <a href="/glass-replacement">glass replacement</a> where a unit has failed.</li>
 </ul>
 <h2>Safe access, documented</h2>
-<p>See it in practice: our <a href="/projects/gilson-college">Gilson College glass atrium case study</a>.</p>
+<p>See it in practice: our <a href="/projects/gilson-college">Gilson College glass atrium</a> and <a href="/projects/northland-shopping-centre">Northland Shopping Centre glass dome</a> case studies.</p>
 <p>Where a skylight needs anchors for safe access, we can install, test and certify them — see <a href="/height-safety">height safety &amp; anchor certification</a>. Every job comes with a SWMS and clear reporting.</p>
 """,
   gallery=[("chad-barrel", "Chadstone: barrel-vault skylight leak repairs", "50% 42%", "Abseal technician resealing a curved barrel-vault skylight at Chadstone Shopping Centre"),
@@ -779,6 +780,49 @@ CASES = [
    ("Can you recaulk a sloped glass roof without scaffold?", "Yes. We rig ropes from the top of the atrium and work down and across the glass on them, so there's no scaffold or EWP to set up across the whole face."),
    ("What sealant did you use on the Gilson College atrium?", "Dowsil 795, a very UV-stable and durable silicone used for structural glazing and weatherproofing. It suits joints that take full sun and movement."),
    ("Why do glass atriums leak?", "Usually because the sealant along the glazing bars and joints has broken down from UV and movement. Failed glazing seals, flashings at the top and bottom, and gutters can also be the cause, so we confirm the source first."),
+  ]),
+ dict(slug="projects/northland-shopping-centre", parent="leak-detection", nav="Case study: Northland Shopping Centre", case=True,
+  title="Glass Dome Leak Repair & Anchor Certification, Northland Shopping Centre | Abseal",
+  desc="Case study: a persistent leak through the glass dome above the cinemas at Northland Shopping Centre, traced to a missing top section and sealed with a UV-stable membrane. Plus new anchors installed, tested and certified.",
+  eyebrow="Case study · Northland Shopping Centre, Victoria",
+  h1="Glass dome leak <em>investigation</em> &amp; repair",
+  lead="The glass dome above the cinemas at Northland Shopping Centre had a persistent leak. We went up to find out why, and found the top of the dome was missing.",
+  img=("nland-cap-done", "Abseal technician on the Northland Shopping Centre glass dome beside the new UV-stable membrane cover at its apex", "50% 45%"),
+  body="""
+<h2>The problem</h2>
+<p>A persistent leak was coming through the large glass dome over the cinema foyer at Northland Shopping Centre, a busy public space with a large sculpture suspended under the glass.</p>
+<h2>What we found</h2>
+<p>When we investigated on top of the dome, we found the cause: the top section of the dome had been removed at some point, most likely by accident during earlier work, leaving an open void right at the apex. No amount of resealing around the glazing would have stopped water getting in through a hole at the top.</p>
+<h2>How we fixed it</h2>
+<ul class="ticks">
+  <li><b>Measured the opening</b>: we took the diameter of the void at the top of the dome.</li>
+  <li><b>Made a cover</b>: a rigid board cut to the exact diameter to close the void.</li>
+  <li><b>Primed it</b> so the membrane would bond properly.</li>
+  <li><b>Waterproofed it</b>: two coats of Pasco Aquaproof 110, a UV-stable liquid membrane, so the cover can sit in full sun on top of the dome.</li>
+</ul>
+<p>It's a good example of why we investigate before we quote. The leak wasn't a sealant failure at all, so a standard recaulk would have cost money and fixed nothing.</p>
+<h2>Second job: anchors for the food court glazing</h2>
+<p>We were also engaged to install new anchor points so other contractors could safely apply window tinting to the glazing above the food court.</p>
+<ul class="ticks">
+  <li><b>New anchors installed</b> in the positions the tinting work needed.</li>
+  <li><b>Load tested</b> on site with a hydraulic anchor tester and digital gauge.</li>
+  <li><b>Tagged and certified</b>, ready for the tinting contractors to use.</li>
+</ul>
+<p>Related: <a href="/skylight-leak-repairs">skylight, atrium and dome leaks</a>, <a href="/leak-detection">leak detection</a> and <a href="/height-safety">height safety &amp; anchor certification</a>.</p>
+""",
+  gallery=[("nland-void", "The open void at the top of the dome", "50% 50%", "The open void at the apex of the Northland glass dome where the top section had been removed"),
+           ("nland-void-seal", "Sealing around the opening", "50% 40%", "Abseal technician applying sealant around the open top of the Northland glass dome"),
+           ("nland-priming", "Priming the new cover", "50% 50%", "Abseal technician priming the new cover fitted over the top of the Northland glass dome"),
+           ("nland-cap-primed", "Cover primed and ready for membrane", "50% 45%", "Primed cover on the apex of the Northland glass dome before the membrane coats"),
+           ("nland-cap-done-2", "Finished: two coats of UV-stable membrane", "50% 45%", "Finished cover on the Northland glass dome with two coats of UV-stable membrane"),
+           ("nland-tech-above", "Working on the dome, seen from below", "50% 50%", "View from inside the cinema foyer looking up at an Abseal technician working on the glass dome"),
+           ("nland-dome-inside", "The dome over the cinema foyer", "50% 40%", "The glass dome over the Northland cinema foyer, seen from inside"),
+           ("nland-pull-test", "Pull testing a new anchor", "50% 45%", "Hydraulic anchor tester with digital gauge pull testing a new anchor at Northland"),
+           ("nland-anchors", "New anchors, tagged and certified", "50% 40%", "Two new eyebolt anchors with certification tags on a wall at Northland Shopping Centre")],
+  faq=[
+   ("Why couldn't the dome leak be fixed by resealing?", "Because the water wasn't getting through a failed seal. The top section of the dome was missing, leaving an open void. The fix was to cover the void and waterproof it."),
+   ("What membrane did you use on the cover?", "Two coats of Pasco Aquaproof 110, a UV-stable liquid membrane, over a primer. It's suited to exposed areas that take full sun."),
+   ("Can you install anchors so other contractors can work safely?", "Yes. At Northland we installed new anchor points, load tested them and tagged and certified them so the tinting contractors could work on the food court glazing."),
   ]),
 ]
 
