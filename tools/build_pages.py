@@ -786,7 +786,7 @@ CASES = [
   desc="Case study: a persistent leak through the glass dome above the cinemas at Northland Shopping Centre, traced to a missing top section and sealed with a UV-stable membrane. Plus new anchors installed, tested and certified.",
   eyebrow="Case study · Northland Shopping Centre, Victoria",
   h1="Glass dome leak <em>investigation</em> &amp; repair",
-  lead="The glass dome above the cinemas at Northland Shopping Centre had a persistent leak. We went up to find out why, and found the top of the dome was missing.",
+  lead="The glass dome above the cinemas at Northland Shopping Centre had a persistent leak. We went up to find out why, found the top of the dome was missing, and fixed it. It has stayed dry since.",
   img=("nland-cap-done", "Abseal technician on the Northland Shopping Centre glass dome beside the new UV-stable membrane cover at its apex", "50% 45%"),
   body="""
 <h2>The problem</h2>
@@ -800,6 +800,8 @@ CASES = [
   <li><b>Primed it</b> so the membrane would bond properly.</li>
   <li><b>Waterproofed it</b>: two coats of Pasco Aquaproof 110, a UV-stable liquid membrane, so the cover can sit in full sun on top of the dome.</li>
 </ul>
+<h2>The result</h2>
+<p>The dome has stayed dry since the cover went on.</p>
 <p>It's a good example of why we investigate before we quote. The leak wasn't a sealant failure at all, so a standard recaulk would have cost money and fixed nothing.</p>
 <h2>Second job: anchors for the food court glazing</h2>
 <p>We were also engaged to install new anchor points so other contractors could safely apply window tinting to the glazing above the food court.</p>
