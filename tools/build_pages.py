@@ -138,7 +138,7 @@ SERVICES = [
  dict(slug="height-safety", key="Height safety inspection & certification",
   nav="Height safety & anchors",
   title="Roof Anchor Certification & Height Safety Melbourne | Abseal",
-  desc="Roof anchor installation, testing, tagging and 12-monthly recertification across Melbourne and Victoria. Height safety inspections with clear compliance reporting, led by an IRATA Level 3 technician.",
+  desc="Roof anchor installation, upgrades, static lines, testing, tagging and 12-monthly recertification across Melbourne and Victoria. Old non-compliant anchors replaced and height safety systems certified, led by an IRATA Level 3 technician.",
   eyebrow="Height safety · Melbourne & Victoria",
   h1="Height safety &amp; <em>anchor</em> certification",
   lead="Inspection, testing and recertification of roof anchor points and height safety systems — with clear compliance reporting your building manager can act on.",
@@ -152,15 +152,31 @@ SERVICES = [
   <li><b>Tagging</b> — each anchor carries an Abseal certification tag with its anchor ID, rating, suitable uses and certification date.</li>
   <li><b>Recertification</b> — inspection and recertification at least every 12 months, logged in your compliance register.</li>
 </ul>
+<h2>Upgrading old anchors and installing static lines</h2>
+<p>Many older buildings still have anchor points that are defunct, damaged or no longer compliant. We remove them, patch and seal the roof sheeting so the old fixing points can't leak, and install new compliant anchors in the right positions for the work the roof needs.</p>
+<ul class="ticks">
+  <li><b>Anchor upgrades</b> — defunct or non-compliant anchors removed and replaced with new compliant anchors, then tested, tagged and certified.</li>
+  <li><b>Roof made watertight</b> — old fixing points patched and sealed as part of the job, because we're leak specialists as well.</li>
+  <li><b>Static lines</b> — new horizontal static line (lifeline) systems installed along roofs, so workers can stay connected while they move.</li>
+  <li><b>Documented</b> — every new anchor and static line is recorded in your height safety and compliance register.</li>
+</ul>
 <h2>Standards and reporting</h2>
 <p>Rope access and fall arrest anchors are certified to AS/NZS ISO 22846.2 and the AS/NZS 1891 series. You get clear reporting on what was inspected, what passed, and anything that needs attention — in a form your building manager or facility manager can act on.</p>
 <p>Abseal is led by Managing Director Michael Kostal, an IRATA Level 3 rope access technician.</p>
 <p>Building or facility manager? Read our guide: <a href="/guides/roof-anchor-inspection">how often do roof anchors need inspecting?</a></p>
 """,
-  gallery=[("svc-height-safety", "Hydraulic anchor pull testing"), ("anchor-tag", "Anchor certification tag"), ("anchor-roof", "Top-mount roof anchor")],
+  gallery=[("hs-staticline-install", "Installing a new static line on a corrugated roof"),
+           ("hs-anchor-upgrade", "Defunct anchor removed and sealed, new compliant anchor installed"),
+           ("hs-staticline-roof", "New static line running across a complex roof"),
+           ("hs-anchor-upgrade-2", "Old anchor point removed and sealed beside its new compliant replacement"),
+           ("hs-staticline-anchor", "Static line intermediate anchor and cable"),
+           ("hs-anchor-new", "New compliant roof anchor on a multi-level building"),
+           ("svc-height-safety", "Hydraulic anchor pull testing"), ("anchor-tag", "Anchor certification tag"), ("anchor-roof", "Top-mount roof anchor")],
   faq=[
    ("How often do roof anchors need recertifying?", "Anchors should be inspected and recertified at least every 12 months. Our tags show each anchor's ID, rating and certification date, and we keep the records for your compliance register."),
    ("Do you install new anchor points?", "Yes. We install new anchors to suit the building and the work, then test, tag and certify them."),
+   ("Can you replace old or non-compliant anchors?", "Yes. We remove defunct or non-compliant anchors, patch and seal the roof where they were, and install new compliant anchors that are tested, tagged and certified."),
+   ("Do you install static lines?", "Yes. We install horizontal static line (lifeline) systems on roofs, along with the anchors and fittings they need, and certify them."),
    ("What's on an Abseal anchor tag?", "The anchor ID, ultimate strength rating, suitable uses (rope access, fall restraint or fall arrest), the certification date and the installer."),
    ("What standards do you certify to?", "Rope access and fall arrest anchors are certified to AS/NZS ISO 22846.2 and the AS/NZS 1891 series."),
   ]),
