@@ -751,7 +751,7 @@ CASES = [
   desc="Case study: a leaking sloped glass atrium at Gilson College, Victoria. Abseal recaulked the glazing by rope access, replacing the failing sealant with Dowsil 795, a UV-stable, durable silicone.",
   eyebrow="Case study · Gilson College, Victoria",
   h1="Glass atrium <em>leak</em> repairs",
-  lead="The large sloped glass atrium at Gilson College had several leaks. We recaulked the glazing on ropes, replacing the failing sealant with a silicone made to last in full sun.",
+  lead="The large sloped glass atrium at Gilson College had several leaks. We recaulked the glazing on ropes, replacing the failing sealant with a silicone made to last in full sun, and the atrium has stayed dry since.",
   img=("gilson-ropes", "Abseal rope access technician in hi-vis working across the sloped glass atrium at Gilson College", "50% 35%"),
   body="""
 <h2>The problem</h2>
@@ -766,6 +766,8 @@ CASES = [
 </ul>
 <h2>Why the sealant choice matters</h2>
 <p>Sloped glazing gets it worse than a vertical wall. It takes the full force of the sun all day, and rain runs straight down the joints instead of off them. A general-purpose sealant will crack and lose adhesion here within a few years. That's why we chose a high-performance glazing silicone built for UV exposure and movement. Choosing the wrong product is an expensive mistake on a glass roof, because you pay for access all over again.</p>
+<h2>The result</h2>
+<p>The atrium has stayed dry since the recaulk.</p>
 <p>Related: <a href="/skylight-leak-repairs">skylight and atrium leaks</a>, <a href="/caulking">caulking &amp; sealant replacement</a> and the <a href="/projects/541-st-kilda-rd">541 St Kilda Rd case study</a>.</p>
 """,
   gallery=[("gilson-recaulk", "Recaulking the glazing joints on ropes", "50% 40%", "Abseal technician on ropes recaulking glazing joints on the Gilson College atrium, with sealant gun and bucket"),
