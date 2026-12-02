@@ -362,7 +362,7 @@ TOPICS = [
   <li><b>New gutter and outlet</b>: a new box gutter was installed and the new outlet sealed in.</li>
   <li><b>Joints and flashings</b>: every lap and joint sealed, and a new capping flashing fixed and sealed to the wall.</li>
 </ul>
-<p>The photos below show the gutter before, the rust we found, and the finished work.</p>
+<p>The photos below show the gutter before, the rust we found, and the finished work. Read the <a href="/projects/541-st-kilda-rd">full 541 St Kilda Rd case study</a>, including the atrium glazing we recaulked and the new stainless steel gutter.</p>
 <p>Related: <a href="/roof-leak-repairs">roof leak repairs</a>, <a href="/skylight-leak-repairs">skylight repairs</a> and <a href="/waterproofing">waterproofing</a>.</p>
 """,
   gallery=[("stk-gutter-before", "Before: gutter full of debris", "50% 60%"),
@@ -704,7 +704,49 @@ GUIDES = [
   ]),
 ]
 
-ALL_BY_SLUG = {**SVC_BY_SLUG, **{t['slug']: t for t in TOPICS}}
+# ---------------------------------------------------------------- project case studies
+CASES = [
+ dict(slug="projects/541-st-kilda-rd", parent="leak-detection", nav="Case study: 541 St Kilda Rd", case=True,
+  title="Atrium Leak Repairs & Box Gutter Replacement, 541 St Kilda Rd Melbourne | Abseal",
+  desc="Case study: ongoing leaks into the entry atrium at The Alfred, 541 St Kilda Rd, Melbourne. Abseal recaulked the atrium glazing and replaced a 16 m box gutter and flashing over the glass canopy by rope access.",
+  eyebrow="Case study · The Alfred, 541 St Kilda Rd, Melbourne",
+  h1="Atrium leaks &amp; box gutter <em>replacement</em>",
+  lead="Several leaks kept coming back into the entry atrium at 541 St Kilda Rd. We tackled both the glazing and the box gutter above the glass canopy, working entirely on ropes, with no scaffold over the glass.",
+  img=("stk-gutter-ropes", "Abseal technician on ropes installing a new stainless steel box gutter beside a glass canopy at 541 St Kilda Rd, Melbourne", "50% 55%"),
+  body="""
+<h2>The problem</h2>
+<p>The entry atrium at The Alfred, 541 St Kilda Rd, had several ongoing leaks. Above it, a long box gutter runs between the building and a glazed canopy. The gutter was full of silt and debris, holding water against its joints, the old outlet had rusted through, and the flashing was faulty. Putting scaffold over the glass wasn't practical, so the whole job was done by rope access.</p>
+<h2>Part 1: recaulking the atrium glazing</h2>
+<p>We cut out the failed sealant on the atrium's glass panels and recaulked them, sealing the joints where water was getting past the glazing.</p>
+<h2>Part 2: replacing the box gutter and flashing</h2>
+<ul class="ticks">
+  <li><b>Safe removal over glass</b>: the old box gutter and faulty flashing were removed on ropes, with exclusion zones set up directly below in case of falling debris.</li>
+  <li><b>Clean-up</b>: debris cleared from the glass canopy and the lobby once the old gutter was out.</li>
+  <li><b>Getting the fall right</b>: a tapered top hat installed under the gutter so it falls to the outlet instead of holding water.</li>
+  <li><b>New stainless steel box gutter</b>: 16 metres long and 200 mm wide, with a new expansion joint to take the movement over that length.</li>
+  <li><b>New flashing</b>: 18 metres of new Colorbond hanging flashing.</li>
+  <li><b>Built to last</b>: stainless steel fixings throughout, and every joint in the gutter and flashing sealed under and over.</li>
+  <li><b>Sealed to the glass</b>: the gutter's return edge sealed to the underside of the existing glass with Dowsil 795 structural silicone.</li>
+</ul>
+<h2>Why the details matter</h2>
+<p>A box gutter beside glazing has very little room for error. Without enough fall it holds water against its joints; without an expansion joint, a 16 metre run of metal moves enough to tear its seals; and the joint between gutter and glass has to stay bonded through years of sun and movement. That's why we used stainless steel for the gutter and fixings, and a structural silicone made for glazing on the edge that meets the glass.</p>
+<p>Related: <a href="/gutter-leak-repairs">box gutter leak repairs</a>, <a href="/skylight-leak-repairs">skylight and atrium leaks</a> and <a href="/caulking">caulking &amp; sealant replacement</a>.</p>
+""",
+  gallery=[("stk-gutter-before", "Before: gutter full of debris", "50% 60%"),
+           ("stk-gutter-rust", "Rusted-out old outlet", "50% 45%"),
+           ("stk-gutter-ropes", "Installing the new gutter on ropes", "50% 55%"),
+           ("stk-gutter-after", "After: the finished gutter run", "50% 60%"),
+           ("stk-gutter-outlet", "New outlet and corner, sealed", "45% 50%"),
+           ("stk-gutter-joint", "Gutter joint lapped and sealed", "50% 55%")],
+  faq=[
+   ("Can a box gutter over a glass canopy be replaced without scaffold?", "Yes. At 541 St Kilda Rd we removed and replaced the whole gutter on ropes, with exclusion zones below, so nothing had to be built over the glass."),
+   ("Why use a tapered top hat under a box gutter?", "It packs the gutter up to a consistent fall, so water runs to the outlet instead of sitting against the joints."),
+   ("Why does a long box gutter need an expansion joint?", "Metal gutters expand and contract with temperature. Over a long run, that movement can tear sealed joints unless an expansion joint takes it up."),
+   ("Why use structural silicone where the gutter meets the glass?", "That joint has to stay bonded to glass through constant sun and movement. A structural glazing silicone is made for exactly that job."),
+  ]),
+]
+
+ALL_BY_SLUG = {**SVC_BY_SLUG, **{t['slug']: t for t in TOPICS}, **{c['slug']: c for c in CASES}}
 
 
 # ---------------------------------------------------------------- shared parts
@@ -879,6 +921,10 @@ def service_page(s):
     parent = SVC_BY_SLUG.get(s.get("parent")) if s.get("parent") else None
     qslug = parent["slug"] if parent else (s["slug"] if s["slug"] in SVC_BY_SLUG else "")
     ld = [
+        {"@context": "https://schema.org", "@type": "Article", "headline": re.sub("<.*?>", "", html.unescape(s["h1"])),
+         "description": s["desc"], "image": f"{SITE}/img/{s['img'][0]}.webp", "url": SITE + path, "mainEntityOfPage": SITE + path,
+         "publisher": BUSINESS_REF | {"@type": "Organization", "name": "Abseal Pty Ltd", "logo": f"{SITE}/img/abseal-logo.png"}}
+        if s.get("case") else
         {"@context": "https://schema.org", "@type": "Service", "name": re.sub("<.*?>", "", html.unescape(s["h1"])),
          "serviceType": s["nav"], "description": s["desc"], "url": SITE + path,
          "provider": BUSINESS_REF | {"@type": "GeneralContractor", "name": "Abseal Pty Ltd", "telephone": PHONE_INTL, "url": SITE + "/"},
@@ -1104,7 +1150,7 @@ def privacy_page():
     return head("Privacy | Abseal Pty Ltd", "How Abseal Pty Ltd handles information sent through abseal.com.au.", "/privacy", None, []) + header() + body + footer() + COMMON_JS + "\n</body>\n</html>\n"
 
 def sitemap():
-    urls = [("/", "1.0")] + [("/" + s["slug"], "0.9") for s in SERVICES] + [("/" + t["slug"], "0.8") for t in TOPICS] + [("/guides", "0.6")] + [("/" + g["slug"], "0.6") for g in GUIDES] + [("/privacy", "0.3")]
+    urls = [("/", "1.0")] + [("/" + s["slug"], "0.9") for s in SERVICES] + [("/" + t["slug"], "0.8") for t in TOPICS] + [("/" + c["slug"], "0.7") for c in CASES] + [("/guides", "0.6")] + [("/" + g["slug"], "0.6") for g in GUIDES] + [("/privacy", "0.3")]
     rows = []
     for u, pr in urls:
         f = ROOT / ("index.html" if u == "/" else u.lstrip("/") + ".html")
@@ -1125,6 +1171,7 @@ def llms():
              "", f"Phone: {PHONE} · Email: {EMAIL} · ABN 65 140 317 577", "", "## Services", ""]
     lines += [f"- [{s['nav']}]({SITE}/{s['slug']}): {s['desc']}" for s in SERVICES]
     lines += ["", "## Common problems", ""] + [f"- [{t['nav']}]({SITE}/{t['slug']}): {t['desc']}" for t in TOPICS]
+    lines += ["", "## Case studies", ""] + [f"- [{c['nav']}]({SITE}/{c['slug']}): {c['desc']}" for c in CASES]
     lines += ["", "## Guides", ""] + [f"- [{g['nav']}]({SITE}/{g['slug']}): {g['desc']}" for g in GUIDES]
     lines += ["", "## Company", "", f"- [Home]({SITE}/): overview, projects, FAQ and enquiry form", f"- [Privacy]({SITE}/privacy)", ""]
     return "\n".join(lines)
@@ -1134,6 +1181,9 @@ def main():
         (ROOT / f"{s['slug']}.html").write_text(service_page(s))
     for t in TOPICS:
         (ROOT / f"{t['slug']}.html").write_text(service_page(t))
+    (ROOT / "projects").mkdir(exist_ok=True)
+    for c in CASES:
+        (ROOT / f"{c['slug']}.html").write_text(service_page(c))
     (ROOT / "guides").mkdir(exist_ok=True)
     for g in GUIDES:
         (ROOT / f"{g['slug']}.html").write_text(guide_page(g))
