@@ -323,7 +323,7 @@ footer{background:var(--ink);color:#9a9da1;border-top:3px solid var(--orange);pa
 .side-list a:hover,.side-list a[aria-current]{color:var(--orange)}
 .p-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:22px 0 8px}
 @media(max-width:600px){.p-gallery{grid-template-columns:1fr 1fr}}
-.p-gallery figure{background:#d9dbdd}
+.p-gallery figure{background:transparent}.p-gallery img{background:#d9dbdd}
 .p-gallery img{width:100%;aspect-ratio:3/4;object-fit:cover}
 .p-gallery figcaption{font-size:13.5px;color:var(--grey);padding:8px 2px 0;background:#fff}
 .why{background:var(--panel)}
