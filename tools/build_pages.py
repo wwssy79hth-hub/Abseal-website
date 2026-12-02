@@ -719,6 +719,7 @@ CASES = [
 <h2>Part 1: recaulking the atrium glazing</h2>
 <p>We cut out the failed sealant on the atrium's glass panels and recaulked them, sealing the joints where water was getting past the glazing.</p>
 <h2>Part 2: replacing the box gutter and flashing</h2>
+<p>The gutter and flashing work was carried out by a licensed plumber on the Abseal team, working on ropes alongside our rope access technicians.</p>
 <ul class="ticks">
   <li><b>Safe removal over glass</b>: the old box gutter and faulty flashing were removed on ropes, with exclusion zones set up directly below in case of falling debris.</li>
   <li><b>Clean-up</b>: debris cleared from the glass canopy and the lobby once the old gutter was out.</li>
