@@ -138,7 +138,7 @@ SERVICES = [
  dict(slug="height-safety", key="Height safety inspection & certification",
   nav="Height safety & anchors",
   title="Roof Anchor Certification & Height Safety Melbourne | Abseal",
-  desc="Roof anchor installation, upgrades, static lines, testing, tagging and 12-monthly recertification across Melbourne and Victoria. Old non-compliant anchors replaced and height safety systems certified, led by an IRATA Level 3 technician.",
+  desc="Roof anchor installation, upgrades, static lines, testing, tagging and 12-monthly recertification across Melbourne and Victoria. Old non-compliant anchors replaced and height safety systems certified by IRATA-certified technicians.",
   eyebrow="Height safety · Melbourne & Victoria",
   h1="Height safety &amp; <em>anchor</em> certification",
   lead="Inspection, testing and recertification of roof anchor points and height safety systems — with clear compliance reporting your building manager can act on.",
@@ -162,7 +162,6 @@ SERVICES = [
 </ul>
 <h2>Standards and reporting</h2>
 <p>Rope access and fall arrest anchors are certified to AS/NZS ISO 22846.2 and the AS/NZS 1891 series. You get clear reporting on what was inspected, what passed, and anything that needs attention — in a form your building manager or facility manager can act on.</p>
-<p>Abseal is led by Managing Director Michael Kostal, an IRATA Level 3 rope access technician.</p>
 <p>Building or facility manager? Read our guide: <a href="/guides/roof-anchor-inspection">how often do roof anchors need inspecting?</a></p>
 """,
   gallery=[("hs-staticline-install", "New static line install: fitting the end anchor"),
@@ -234,7 +233,7 @@ SERVICES = [
 """,
   gallery=[("hero-swinburne", "Swinburne University facade"), ("g-latrobe", "La Trobe University"), ("g-shaft", "Stripping formwork and clearing a riser shaft")],
   faq=[
-   ("Is rope access safe?", "Yes. Industrial rope access is a highly regulated method with an excellent safety record. Our team is IRATA-certified, the business is led by an IRATA Level 3 technician, and we prepare a SWMS for every job."),
+   ("Is rope access safe?", "Yes. Industrial rope access is a highly regulated method with an excellent safety record. Our team is IRATA-certified, and we prepare a SWMS for every job."),
    ("Is rope access cheaper than scaffold?", "On many multi-level jobs it is, because there's no scaffold to hire, erect and dismantle. For some jobs an EWP or scaffold is the better choice — we'll tell you honestly."),
    ("Do you provide SWMS and insurance details?", "Yes. We prepare a Safe Work Method Statement for each job, and certificates of currency are available on request."),
    ("Where do you work?", AREA_SENTENCE),
@@ -500,7 +499,7 @@ GUIDES = [
 """,
   faq=[
    ("How often do roof anchors need to be recertified?", "At least every 12 months under AS/NZS 1891.4, or more often if the manufacturer or site conditions require it."),
-   ("Who can inspect roof anchors?", "A competent person with the training and experience to inspect height safety systems. Abseal is led by an IRATA Level 3 rope access technician."),
+   ("Who can inspect roof anchors?", "A competent person with the training and experience to inspect height safety systems. Abseal's inspections are carried out by IRATA-certified rope access technicians."),
    ("Can contractors use anchors that are out of date?", "They shouldn't. If the tag shows the last inspection was more than 12 months ago, the anchor should be reinspected before it's used."),
   ]),
  dict(slug="guides/why-is-my-window-leaking", nav="Why is my window leaking?",
@@ -831,7 +830,7 @@ def guide_page(g):
     ld = [
         {"@context": "https://schema.org", "@type": "Article", "headline": re.sub("<.*?>", "", html.unescape(g["h1"])),
          "description": g["desc"], "image": f"{SITE}/img/{img}.webp", "datePublished": TODAY, "dateModified": TODAY,
-         "author": {"@type": "Person", "name": "Michael Kostal", "jobTitle": "Managing Director, IRATA Level 3", "worksFor": BUSINESS_REF},
+         "author": {"@type": "Person", "name": "Michael Kostal", "jobTitle": "Managing Director", "worksFor": BUSINESS_REF},
          "publisher": BUSINESS_REF | {"@type": "Organization", "name": "Abseal Pty Ltd", "logo": f"{SITE}/img/abseal-logo.png"},
          "mainEntityOfPage": SITE + path},
         {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
@@ -851,7 +850,7 @@ def guide_page(g):
       <p class="eyebrow">Guide · Abseal Pty Ltd</p>
       <h1>{g["h1"]}</h1>
       <p class="lead">{g["lead"]}</p>
-      <p class="byline">By Michael Kostal, Managing Director (IRATA Level 3) · Updated {datetime.date.today().strftime("%B %Y")}</p>
+      <p class="byline">By Michael Kostal, Managing Director · Updated {datetime.date.today().strftime("%B %Y")}</p>
     </div>
     <div class="p-hero-img">{img_tag(img, alt, pos, lazy=False)}</div>
   </div>
