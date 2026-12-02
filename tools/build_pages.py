@@ -165,11 +165,11 @@ SERVICES = [
 <p>Abseal is led by Managing Director Michael Kostal, an IRATA Level 3 rope access technician.</p>
 <p>Building or facility manager? Read our guide: <a href="/guides/roof-anchor-inspection">how often do roof anchors need inspecting?</a></p>
 """,
-  gallery=[("hs-staticline-install", "Installing a new static line on a corrugated roof"),
+  gallery=[("hs-staticline-install", "New static line install: fitting the end anchor"),
+           ("hs-staticline-anchor", "New static line install: intermediate anchor"),
+           ("hs-staticline-roof", "New static line install: completed line across the roof"),
            ("hs-anchor-upgrade", "Defunct anchor removed and sealed, new compliant anchor installed"),
-           ("hs-staticline-roof", "New static line running across a complex roof"),
            ("hs-anchor-upgrade-2", "Old anchor point removed and sealed beside its new compliant replacement"),
-           ("hs-staticline-anchor", "Static line intermediate anchor and cable"),
            ("hs-anchor-new", "New compliant roof anchor on a multi-level building"),
            ("svc-height-safety", "Hydraulic anchor pull testing"), ("anchor-tag", "Anchor certification tag"), ("anchor-roof", "Top-mount roof anchor")],
   faq=[
