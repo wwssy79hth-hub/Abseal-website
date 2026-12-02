@@ -29,13 +29,21 @@ SLOGAN_SVG = ('<svg class="{cls}" viewBox="0 0 480 24" role="img" aria-label="Ro
 SERVICES = [
  dict(slug="glass-replacement", key="Glass replacement / curtain walls & facades",
   nav="Glass replacement",
-  title="Rope Access Glass Replacement Melbourne | Abseal Pty Ltd",
-  desc="Rope access glass replacement across Melbourne and Victoria. Abseal partners with leading glass replacement and strata companies to replace facade, curtain wall and atrium glass without scaffold.",
-  eyebrow="Glass replacement · Melbourne & Victoria",
-  h1="Rope access <em>glass</em> replacement",
+  title="Window Glass Replacement Melbourne — High-Rise & Commercial | Abseal",
+  desc="Window glass replacement in Melbourne for apartments, offices and commercial buildings. Cracked panes, failed double glazed units and curtain wall glass replaced by rope access, without scaffold.",
+  eyebrow="Window glass replacement · Melbourne & Victoria",
+  h1="Window <em>glass</em> replacement, Melbourne",
   lead="Glass replacement is core work for Abseal. We partner with some of Melbourne's leading glass replacement companies, supplying trade-qualified rope access crews to replace glass on facades, curtain walls, atriums and skylights — without the cost and disruption of scaffold or EWPs.",
   img=("svc-glazing", "Two helmeted Abseal technicians working on a glazed curtain wall high above a busy intersection", "35% 60%"),
   body="""
+<h2>Replacing window glass on multi-level buildings</h2>
+<p>A cracked pane, a fogged double glazed unit or a broken window on the fifth floor all need replacing the same way: someone has to safely get to the outside of the glass. That's what we do. We replace window glass on apartments, offices, shopping centres and commercial buildings across Melbourne, working with leading glass replacement companies who supply and cut the glass.</p>
+<ul class="ticks">
+  <li><b>Cracked or broken panes</b>: made safe, then replaced with the right glass for the frame.</li>
+  <li><b>Failed double glazed units</b>: fogged or moisture-filled units (IGUs) swapped out and resealed.</li>
+  <li><b>Apartment windows</b>: for owners, tenants and strata managers, with photos and a clear scope.</li>
+  <li><b>Shopfronts, offices and atriums</b>: including after-hours work where the site needs it.</li>
+</ul>
 <h2>Glass replacement where scaffold can't reach</h2>
 <p>On multi-level buildings, the hardest part of replacing a cracked or failed glass unit is often getting to it. Our rope access teams reach facade, curtain wall and atrium glazing directly from above, so the work can go ahead with minimal set-up, less disruption to tenants and the street, and no need to tie up a footpath with scaffold.</p>
 <ul class="ticks">
@@ -52,6 +60,8 @@ SERVICES = [
 """,
   gallery=[("job-12", "Curtain wall works"), ("job-04", "Glazing sealant replacement"), ("g-triangles", "NAB building, Docklands")],
   faq=[
+   ("How much does window glass replacement cost?", "It depends mostly on getting to the glass. The size and type of glass (single, laminated, toughened or a double glazed unit), the frame and glazing system, how high it is and how the site can be accessed all change the price. We quote each job after seeing it, and quotes are obligation-free."),
+   ("Do you replace double glazed units?", "Yes. Working with our glass replacement partners, we replace fogged or failed double glazed units (IGUs) and reseal them properly, including on upper levels by rope access."),
    ("Can glass be replaced on a high-rise without scaffold?", "Often, yes. Rope access is frequently the quickest and most cost-effective way to reach facade and curtain wall glazing on multi-level buildings. We'll look at the job and tell you honestly whether rope access, an EWP or scaffold suits it best."),
    ("Do you work with glass replacement companies or directly with building owners?", "Both. We partner with leading Melbourne glass replacement companies as their rope access and sealing crew, and we also work directly with strata managers, owners corporations, builders and facility managers."),
    ("Can you work out why a window is leaking before glass is replaced?", "Yes. Leak detection is core work for us. We'll confirm whether the glass, the perimeter seal, the frame or something else entirely is letting water in, so you don't replace glass that isn't the problem."),
@@ -86,7 +96,7 @@ SERVICES = [
 </ul>
 <p>Because so many leaks start at the glazing, our <a href="/glass-replacement">glass replacement</a> experience is a big part of finding the true source — and of making sure the fix lasts.</p>
 <h2>Specific leak problems</h2>
-<p>More on the leaks we fix most often: <a href="/window-leak-repairs">window leaks</a>, <a href="/skylight-leak-repairs">skylight and atrium leaks</a> and <a href="/balcony-leak-repairs">balcony leaks</a>. Or read our guide, <a href="/guides/why-is-my-window-leaking">why is my window leaking?</a></p>
+<p>More on the leaks we fix most often: <a href="/window-leak-repairs">window leaks</a>, <a href="/roof-leak-repairs">roof leaks</a>, <a href="/gutter-leak-repairs">box gutter leaks</a>, <a href="/skylight-leak-repairs">skylight and atrium leaks</a> and <a href="/balcony-leak-repairs">balcony leaks</a>. Or read our guide, <a href="/guides/why-is-my-window-leaking">why is my window leaking?</a></p>
 """,
   gallery=[("job-03", "Melbourne Central tower atrium: night works"), ("job-10", "CBD facade repairs"), ("g-sew", "South East Water building")],
   faq=[
@@ -156,13 +166,15 @@ SERVICES = [
   ]),
  dict(slug="waterproofing", key="Waterproofing",
   nav="Waterproofing",
-  title="Waterproofing Melbourne — Roofs, Balconies & Facades | Abseal Pty Ltd",
-  desc="Waterproofing for Melbourne buildings — roof and balcony membranes including torch-on, planter boxes, joints and penetrations — installed by our in-house crew and accessible by rope access.",
+  title="Waterproofers Melbourne — Balconies, Roofs & Box Gutters | Abseal",
+  desc="Melbourne waterproofers for apartments, strata and commercial buildings. Balcony, roof, box gutter and planter box waterproofing, including torch-on membranes installed by our own crew.",
   eyebrow="Waterproofing · Melbourne & Victoria",
-  h1="Building <em>waterproofing</em>",
+  h1="Melbourne <em>waterproofers</em> for multi-level buildings",
   lead="Membranes, joints and penetrations sealed to keep water out of the building envelope — on roofs, balconies, planter boxes and facades.",
   img=("svc-waterproofing", "Helmeted technician on ropes applying flashing tape and membrane around a new window opening", "40% 14%"),
   body="""
+<h2>Waterproofing contractors for strata and commercial buildings</h2>
+<p>Abseal is a Melbourne waterproofing contractor for apartment buildings, owners corporations, commercial and industrial sites. Our own in-house crew does the work, from torch-on roof membranes to balcony and planter box repairs. Because we're also leak detection specialists, we confirm where the water is getting in before we waterproof anything.</p>
 <h2>Keeping water out of the building envelope</h2>
 <p>Waterproofing is where a lot of leaks are won or lost. We waterproof roofs, balconies, planter boxes, window openings and facade details, and because our team can work on ropes, we can reach the details that are hard to get to on multi-level buildings.</p>
 <ul class="ticks">
@@ -174,9 +186,11 @@ SERVICES = [
 </ul>
 <h2>Waterproofing backed by leak detection</h2>
 <p>When waterproofing is part of a leak problem, we don't guess. Our <a href="/leak-detection">leak detection</a> work confirms where water is actually getting in, so the waterproofing goes where it's needed and the problem is fixed for good.</p>
+<p>Related: <a href="/balcony-leak-repairs">balcony leak repairs</a>, <a href="/gutter-leak-repairs">box gutter leak repairs</a> and <a href="/roof-leak-repairs">roof leak repairs</a>.</p>
 """,
   gallery=[("job-05", "AAMI Park roof works"), ("g-walkways", "Walkway & facade works"), ("job-07", "AAMI Park canopy")],
   faq=[
+   ("What does a waterproofer do?", "A waterproofer installs and repairs the membranes, flashings and sealed joints that stop water getting into a building, on roofs, balconies, planter boxes, box gutters, wet areas and around windows. We specialise in the external building envelope of multi-level, strata and commercial buildings."),
    ("Do you install torch-on membranes?", "Yes. We install torch-on (APP bitumen sheet) membranes with our own in-house crew."),
    ("My balcony is leaking into the unit below — can you help?", "Yes. Balconies and planter boxes are a common source of leaks. We'll investigate to confirm the source, then quote the right waterproofing repair."),
    ("Can you waterproof details on upper levels without scaffold?", "Often, yes. Our team is rope access certified, so we can reach facade and window details on multi-level buildings without scaffold."),
@@ -243,13 +257,15 @@ TOPICS = [
    ("Do you guarantee window leak repairs?", "We guarantee our work and workmanship on every repair we carry out."),
   ]),
  dict(slug="skylight-leak-repairs", parent="leak-detection", nav="Skylight leak repairs",
-  title="Skylight & Atrium Leak Repairs Melbourne | Abseal Pty Ltd",
-  desc="Leaking skylights, atriums and glazed roofs repaired across Melbourne — shopping centres, offices and apartments. Recaulking, glazing seals and flashings, with rope access over glazed roofs.",
-  eyebrow="Skylight leaks · Melbourne & Victoria",
-  h1="Skylight &amp; atrium <em>leak</em> repairs",
+  title="Skylight Repairs Melbourne — Leaks, Seals & Glass | Abseal Pty Ltd",
+  desc="Skylight repairs across Melbourne: leaking skylights, failed seals, flashings and cracked glass fixed on shopping centres, offices and apartment buildings, with rope access over glazed roofs.",
+  eyebrow="Skylight repairs · Melbourne & Victoria",
+  h1="Skylight <em>repairs</em> &amp; leak fixes",
   lead="Skylights, atriums and glazed roofs take the full force of the weather — and when they leak, the water lands somewhere very visible. We find the failed seal or flashing and fix it properly.",
   img=("svc-leaks", "Abseal technician working on a large glazed dome skylight on a shopping centre roof", "40% 55%"),
   body="""
+<h2>Skylight repairs for commercial and apartment buildings</h2>
+<p>We repair skylights, atriums and glazed roofs across Melbourne: shopping centre malls, office lobbies, apartment buildings and travelator roofs. Most skylight repairs we're called to are leaks, but we also replace cracked glass, perished seals and damaged flashings, and recaulk skylights that have been patched too many times.</p>
 <h2>Glazed roofs need specialist access</h2>
 <p>Skylights over shopping centre malls, travelators, atriums and lobbies are often impossible to reach safely without rope access. Our team works over and around glazed roofs every week — including night works when the space below has to stay open during the day.</p>
 <h2>What we fix</h2>
@@ -265,6 +281,7 @@ TOPICS = [
 """,
   gallery=[("job-03", "Melbourne Central tower atrium: night works"), ("job-07", "AAMI Park canopy"), ("job-05", "AAMI Park roof works")],
   faq=[
+   ("How much does skylight repair cost?", "It depends on what's failed and how hard the skylight is to reach. Resealing a few joints costs far less than replacing glazing or rebuilding flashings, and access over a large glazed roof is a big part of the price. We inspect first and give an obligation-free quote."),
    ("Can you repair a skylight while the shopping centre stays open?", "Often, yes. We can plan the work around trading hours, including night works where the area below needs to stay open during the day."),
    ("Why does our skylight keep leaking after it's been resealed?", "Usually because the real source wasn't the sealant — it may be a flashing, upstand, box gutter or a failed glazing seal. We confirm the cause before we quote."),
    ("Do you need anchors to work on a skylight?", "Safe access over a glazed roof needs suitable anchor points. If they're missing or out of certification, we can install, test and certify them."),
@@ -295,6 +312,66 @@ TOPICS = [
    ("Water is coming through my ceiling from the balcony above — what now?", "Tell your strata manager and get the source investigated. We can inspect, confirm where the water is entering and provide findings and a scope for the repair."),
    ("Do you have to remove all the tiles?", "Not always. Depending on the cause, some leaks can be fixed at the sill, drainage or joints. Where the membrane has failed, a full rebuild may be needed — we'll explain the options."),
    ("Do you install torch-on membranes?", "Yes. We install torch-on (APP bitumen sheet) membranes with our own in-house crew."),
+   ("Where do you work?", AREA_SENTENCE),
+  ]),
+ dict(slug="gutter-leak-repairs", parent="waterproofing", nav="Box gutter leak repairs",
+  title="Box Gutter & Gutter Leak Repairs Melbourne | Abseal Pty Ltd",
+  desc="Leaking box gutters and gutters on commercial, strata and multi-level buildings repaired across Melbourne: joints, linings, sumps and overflows fixed or replaced, with rope access where needed.",
+  eyebrow="Gutter leaks · Melbourne & Victoria",
+  h1="Box gutter &amp; gutter <em>leak</em> repairs",
+  lead="When a box gutter leaks, the water usually ends up inside the building, in ceilings, walls and tenancies. We find where it's getting out of the gutter and fix it properly, or replace the gutter if it's past repair.",
+  img=("job-07", "Abseal technicians working on a large roof canopy", "50% 45%"),
+  body="""
+<h2>Why box gutters leak</h2>
+<ul class="ticks">
+  <li><b>Failed joints and laps</b>: sealant and rivets at gutter joints break down with movement and heat.</li>
+  <li><b>Rust and pinholes</b>: steel gutters that hold water corrode from the inside.</li>
+  <li><b>Sumps and outlets</b>: poorly sealed rainwater heads, sumps and downpipe outlets.</li>
+  <li><b>No overflow, or a blocked one</b>: in a heavy storm the gutter fills and spills back into the building.</li>
+  <li><b>Flashings and cappings</b>: where the gutter meets walls, parapets and skylights.</li>
+  <li><b>Debris</b>: leaves and silt that hold water against joints.</li>
+</ul>
+<h2>Repair or replace</h2>
+<p>Many gutter leaks can be fixed by cutting out and resealing joints, sealing sumps and outlets, or lining the gutter with a membrane. Where a gutter has rusted through or was never built to cope, we remove it and install a new one. We'll tell you which makes sense and why, with photos.</p>
+<h2>Gutters that are hard to get to</h2>
+<p>Box gutters often sit between roofs, behind parapets or over glass canopies and footpaths. Our rope access teams can reach them without scaffold, including removing and replacing gutters above glazed canopies. We provide a SWMS for every job and can install and certify anchors where there are none. See <a href="/height-safety">height safety &amp; anchors</a>.</p>
+<p>Related: <a href="/roof-leak-repairs">roof leak repairs</a>, <a href="/skylight-leak-repairs">skylight repairs</a> and <a href="/waterproofing">waterproofing</a>.</p>
+""",
+  gallery=[("job-05", "AAMI Park roof works"), ("g-walkways", "Walkway & facade works"), ("svc-leaks", "Glazed roof leak works")],
+  faq=[
+   ("Why does our box gutter only leak in heavy rain?", "Often because the gutter, sump or outlet can't handle the volume. The water rises above the joints or spills over the back of the gutter into the building. An overflow, or a larger outlet, may be part of the fix."),
+   ("Can a leaking box gutter be repaired or does it need replacing?", "Many can be repaired by resealing joints and outlets or lining the gutter. If it has rusted through or is undersized, replacement is usually the better long-term fix. We'll show you what we find."),
+   ("Can you work on a box gutter above a glass canopy?", "Yes. We use rope access to reach gutters over canopies, footpaths and atriums without scaffold, with a SWMS for every job."),
+   ("Where do you work?", AREA_SENTENCE),
+  ]),
+ dict(slug="roof-leak-repairs", parent="leak-detection", nav="Roof leak repairs",
+  title="Roof Leak Repairs Melbourne — Commercial & Strata Buildings | Abseal",
+  desc="Roof leak repairs for Melbourne apartment, strata and commercial buildings. We find the true source (penetrations, flashings, box gutters, skylights or membranes), fix it and guarantee the work.",
+  eyebrow="Roof leaks · Melbourne & Victoria",
+  h1="Roof leak <em>repairs</em>",
+  lead="On a large or multi-level roof, the hard part is finding exactly where the water gets in. We trace it to the source, fix it properly and guarantee the work, so you're not calling someone back after the next storm.",
+  img=("job-05", "Abseal crew carrying out roof works on a large stadium roof", "50% 50%"),
+  body="""
+<h2>Where roof leaks usually start</h2>
+<ul class="ticks">
+  <li><b>Penetrations</b>: plant, vents, pipes and conduits through the roof.</li>
+  <li><b>Flashings and cappings</b>: at walls, parapets, upstands and ridges.</li>
+  <li><b>Box gutters and sumps</b>: see <a href="/gutter-leak-repairs">box gutter leak repairs</a>.</li>
+  <li><b>Skylights and glazed roofs</b>: see <a href="/skylight-leak-repairs">skylight repairs</a>.</li>
+  <li><b>Membrane roofs</b>: failed laps, blisters and damaged membranes on flat roofs.</li>
+  <li><b>Sheet laps and fixings</b>: on metal roofs, especially at low pitches.</li>
+</ul>
+<h2>Find it, then fix it</h2>
+<p>Water travels along roof sheets, purlins and slabs before it shows up inside, so a stain in the ceiling is rarely under the leak. We inspect the roof and the inside, test where needed to confirm the entry point, then quote the repair. That might be resealing, new flashings, a gutter repair or a new <a href="/waterproofing">torch-on membrane</a> installed by our own crew.</p>
+<h2>Built for strata and commercial buildings</h2>
+<p>We work on apartment buildings, shopping centres, offices and industrial roofs. Strata and building managers get clear findings with photos and a written scope. Where roof access needs anchors, we can install, test and certify them.</p>
+<p>Wondering about price? Read our guide: <a href="/guides/roof-leak-repair-cost">roof leak repair cost in Melbourne</a>.</p>
+""",
+  gallery=[("job-07", "AAMI Park canopy"), ("svc-leaks", "Glazed roof leak works"), ("anchor-roof", "Top-mount roof anchor")],
+  faq=[
+   ("Why can't anyone find our roof leak?", "Because water rarely comes in where it shows. It runs along sheets, purlins and slabs first. We investigate the roof and the inside, and test to confirm the entry point before quoting."),
+   ("Do you fix roof leaks on apartment buildings?", "Yes. We fix roof leaks on strata, apartment and commercial buildings, including roofs that need rope access or anchors to reach safely."),
+   ("Do you guarantee roof leak repairs?", "We guarantee our work and workmanship on every repair we carry out."),
    ("Where do you work?", AREA_SENTENCE),
   ]),
  dict(slug="strata-services", parent=None, nav="For strata managers",
@@ -329,6 +406,43 @@ TOPICS = [
 ]
 
 GUIDES = [
+ dict(slug="guides/roof-leak-repair-cost", nav="How much does roof leak repair cost?",
+  title="Roof Leak Repair Cost in Melbourne (2026 Guide) | Abseal",
+  desc="What affects the cost of fixing a roof leak in Melbourne: finding the source, access, the type of repair and the roof. A plain-English 2026 guide for strata, building and facility managers.",
+  h1="How much does roof leak repair <em>cost</em>?",
+  lead="What drives the price of fixing a roof leak in Melbourne, and how to avoid paying for the same leak twice.",
+  img=("job-05", "Abseal crew carrying out roof works on a large stadium roof", "50% 50%"),
+  related=["roof-leak-repairs", "gutter-leak-repairs", "leak-detection"],
+  body="""
+<h2>The short answer</h2>
+<p>A small, easy-to-reach repair, like resealing a flashing or a penetration, costs far less than rebuilding a box gutter or re-membraning a flat roof. The biggest swings in price come from three things: how long it takes to find the leak, how hard the roof is to get to, and what has actually failed.</p>
+<h2>What affects the cost</h2>
+<ul class="ticks">
+  <li><b>Finding the source</b>: a leak that's obvious on the roof is quick. One that's travelled along the slab may need investigation and water testing first.</li>
+  <li><b>Access</b>: a single-storey roof with a ladder is very different from a multi-level roof that needs anchors, rope access or an EWP.</li>
+  <li><b>Type of repair</b>: resealing joints and penetrations, new flashings, box gutter repairs or replacement, skylight work, or a new membrane.</li>
+  <li><b>Roof type</b>: metal sheet, membrane, tiles or glazed roofs each need different methods and materials.</li>
+  <li><b>Size and number of leaks</b>: one penetration, or every lap on a large commercial roof.</li>
+  <li><b>Making it safe</b>: anchors, edge protection and a SWMS where the roof requires them.</li>
+</ul>
+<h2>The expensive mistake: fixing the wrong thing</h2>
+<p>The most costly roof leak is the one that gets "fixed" three times. Patching the wrong spot means paying again after the next storm, plus the damage inside. Paying for a proper investigation first usually saves money overall.</p>
+<h2>How to keep the cost down</h2>
+<ul class="ticks">
+  <li>Note when it leaks: every rain, or only in heavy storms or certain wind directions.</li>
+  <li>Take photos of the stains and where they appear inside.</li>
+  <li>Keep box gutters, sumps and outlets clear of debris.</li>
+  <li>Get leaks looked at early, before water damages ceilings, insulation and fit-outs.</li>
+</ul>
+<h2>Getting a quote</h2>
+<p>We inspect, find the source and give a written, obligation-free quote for the repair, with photos that strata committees and building managers can act on. See <a href="/roof-leak-repairs">roof leak repairs</a>.</p>
+<p><i>This guide is general information. Every roof is different, and the only reliable price is a quote after inspection.</i></p>
+""",
+  faq=[
+   ("How much does it cost to fix a roof leak?", "It depends on how long the leak takes to find, how hard the roof is to access and what has failed. Small reseals cost much less than gutter replacement or new membranes. A quote after inspection is the only reliable price."),
+   ("Is it worth paying for a leak investigation?", "Usually, yes. Confirming the true source first avoids paying for repairs that don't stop the leak."),
+   ("Who pays for a roof leak in an apartment building?", "The roof is usually common property, so the owners corporation is normally responsible. Your strata manager can confirm."),
+  ]),
  dict(slug="guides/roof-anchor-inspection", nav="How often do roof anchors need inspecting?",
   title="How Often Do Roof Anchors Need Inspecting? A Guide for Victoria | Abseal",
   desc="A plain-English guide for building and facility managers in Victoria: how often roof anchors and height safety systems need inspecting, what's on an anchor tag, and what happens if they're overdue.",
