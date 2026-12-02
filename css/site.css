@@ -364,3 +364,9 @@ footer{background:var(--ink);color:#9a9da1;border-top:3px solid var(--orange);pa
 .crumbs a{text-decoration:underline;text-underline-offset:3px}
 .prose a{color:var(--orange-deep);text-decoration:underline;text-underline-offset:3px;font-weight:600}
 .cta-band p{opacity:1}
+.byline{margin-top:18px;font-size:14.5px;color:#9a9da1}
+.why-card b a:hover{color:var(--orange)}
+.leak-links{margin-top:36px;color:#c9cccf;font-size:16px}
+.leak-links a{color:#fff;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.leak-links a:hover{color:var(--orange)}
+.faq details p a{color:var(--orange-deep);font-weight:600}

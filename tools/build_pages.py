@@ -85,6 +85,8 @@ SERVICES = [
   <li>Expansion and movement joints</li>
 </ul>
 <p>Because so many leaks start at the glazing, our <a href="/glass-replacement">glass replacement</a> experience is a big part of finding the true source — and of making sure the fix lasts.</p>
+<h2>Specific leak problems</h2>
+<p>More on the leaks we fix most often: <a href="/window-leak-repairs">window leaks</a>, <a href="/skylight-leak-repairs">skylight and atrium leaks</a> and <a href="/balcony-leak-repairs">balcony leaks</a>. Or read our guide, <a href="/guides/why-is-my-window-leaking">why is my window leaking?</a></p>
 """,
   gallery=[("job-03", "Melbourne Central tower atrium: night works"), ("job-10", "CBD facade repairs"), ("g-sew", "South East Water building")],
   faq=[
@@ -143,6 +145,7 @@ SERVICES = [
 <h2>Standards and reporting</h2>
 <p>Rope access and fall arrest anchors are certified to AS/NZS ISO 22846.2 and the AS/NZS 1891 series. You get clear reporting on what was inspected, what passed, and anything that needs attention — in a form your building manager or facility manager can act on.</p>
 <p>Abseal is led by Managing Director Michael Kostal, an IRATA Level 3 rope access technician.</p>
+<p>Building or facility manager? Read our guide: <a href="/guides/roof-anchor-inspection">how often do roof anchors need inspecting?</a></p>
 """,
   gallery=[("svc-height-safety", "Hydraulic anchor pull testing"), ("anchor-tag", "Anchor certification tag"), ("anchor-roof", "Top-mount roof anchor")],
   faq=[
@@ -209,6 +212,194 @@ SERVICES = [
 ]
 SVC_BY_SLUG = {s["slug"]: s for s in SERVICES}
 
+# ---------------------------------------------------------------- targeted problem pages
+TOPICS = [
+ dict(slug="window-leak-repairs", parent="leak-detection", nav="Window leak repairs",
+  title="Window Leak Repairs Melbourne — Apartments & Commercial | Abseal",
+  desc="Leaking windows in apartments and commercial buildings fixed at the source. Abseal finds why water is getting past the glazing, then reseals, repairs or replaces — by rope access, no scaffold.",
+  eyebrow="Window leaks · Melbourne & Victoria",
+  h1="Window leak <em>repairs</em>",
+  lead="Water coming in around a window is one of the most common leaks we fix — and one of the most commonly misdiagnosed. We find out exactly why it's leaking, then fix it properly, inside and out.",
+  img=("job-04", "Two Abseal technicians on ropes replacing glazing sealant on a multi-level building", "50% 40%"),
+  body="""
+<h2>Why windows leak</h2>
+<ul class="ticks">
+  <li><b>Failed perimeter sealant</b> — the joint between the window frame and the building has cracked, shrunk or pulled away.</li>
+  <li><b>Glazing seals and gaskets</b> — perished or shrunken seals around the glass itself.</li>
+  <li><b>Frame joints</b> — leaking mitres and joints in the window frame.</li>
+  <li><b>Sill and hob details</b> — flashings and waterproofing below the window that were never right, or have failed.</li>
+  <li><b>Blocked drainage</b> — weep holes and drainage paths that can't do their job.</li>
+  <li><b>Something above</b> — water entering higher up and showing at the window.</li>
+</ul>
+<h2>How we fix them</h2>
+<p>We inspect the window from inside and, by rope access, from outside — without scaffold. Once we've confirmed the cause, we carry out the right repair: cutting out and replacing failed sealant, resealing glazing, repairing hobs and flashings, or arranging <a href="/glass-replacement">glass replacement</a> where the unit itself has failed. We guarantee our work and workmanship.</p>
+<p>For apartment buildings, we can report back to the strata manager with photos and a clear scope, so the owners corporation can approve the work with confidence.</p>
+""",
+  gallery=[("job-12", "Curtain wall works"), ("job-08", "Inner-city facade sealing"), ("job-10", "CBD facade repairs")],
+  faq=[
+   ("Can you fix a leaking window on a high-rise apartment?", "Yes. Our rope access teams reach windows on multi-level buildings from outside, without scaffold, to inspect and fix the source of the leak."),
+   ("Will resealing the window fix the leak?", "Sometimes — but not always. If the water is coming through a failed hob, flashing or from higher up the building, resealing alone won't fix it. That's why we confirm the cause before we quote."),
+   ("Who pays for a leaking window in an apartment?", "It depends on whether the window is lot property or common property under the owners corporation's rules. Your strata manager can confirm; we can provide findings and photos to help."),
+   ("Do you guarantee window leak repairs?", "We guarantee our work and workmanship on every repair we carry out."),
+  ]),
+ dict(slug="skylight-leak-repairs", parent="leak-detection", nav="Skylight leak repairs",
+  title="Skylight & Atrium Leak Repairs Melbourne | Abseal Pty Ltd",
+  desc="Leaking skylights, atriums and glazed roofs repaired across Melbourne — shopping centres, offices and apartments. Recaulking, glazing seals and flashings, with rope access over glazed roofs.",
+  eyebrow="Skylight leaks · Melbourne & Victoria",
+  h1="Skylight &amp; atrium <em>leak</em> repairs",
+  lead="Skylights, atriums and glazed roofs take the full force of the weather — and when they leak, the water lands somewhere very visible. We find the failed seal or flashing and fix it properly.",
+  img=("svc-leaks", "Abseal technician working on a large glazed dome skylight on a shopping centre roof", "40% 55%"),
+  body="""
+<h2>Glazed roofs need specialist access</h2>
+<p>Skylights over shopping centre malls, travelators, atriums and lobbies are often impossible to reach safely without rope access. Our team works over and around glazed roofs every week — including night works when the space below has to stay open during the day.</p>
+<h2>What we fix</h2>
+<ul class="ticks">
+  <li><b>Recaulking</b> — cutting out failed sealant on glazing bars, caps and perimeter joints and resealing with the right product.</li>
+  <li><b>Glazing seals</b> — replacing perished seals and gaskets around skylight glazing.</li>
+  <li><b>Flashings &amp; upstands</b> — the junction between the skylight and the roof, a very common source of leaks.</li>
+  <li><b>Box gutters</b> — gutters around skylights that overflow or leak into the ceiling.</li>
+  <li><b>Cracked glass</b> — <a href="/glass-replacement">glass replacement</a> where a unit has failed.</li>
+</ul>
+<h2>Safe access, documented</h2>
+<p>Where a skylight needs anchors for safe access, we can install, test and certify them — see <a href="/height-safety">height safety &amp; anchor certification</a>. Every job comes with a SWMS and clear reporting.</p>
+""",
+  gallery=[("job-03", "Melbourne Central tower atrium: night works"), ("job-07", "AAMI Park canopy"), ("job-05", "AAMI Park roof works")],
+  faq=[
+   ("Can you repair a skylight while the shopping centre stays open?", "Often, yes. We can plan the work around trading hours, including night works where the area below needs to stay open during the day."),
+   ("Why does our skylight keep leaking after it's been resealed?", "Usually because the real source wasn't the sealant — it may be a flashing, upstand, box gutter or a failed glazing seal. We confirm the cause before we quote."),
+   ("Do you need anchors to work on a skylight?", "Safe access over a glazed roof needs suitable anchor points. If they're missing or out of certification, we can install, test and certify them."),
+   ("Where do you work?", AREA_SENTENCE),
+  ]),
+ dict(slug="balcony-leak-repairs", parent="waterproofing", nav="Balcony leak repairs",
+  title="Balcony Leak Repairs & Waterproofing Melbourne | Abseal Pty Ltd",
+  desc="Balcony and planter box leaks into the apartment below, found and fixed. Abseal investigates the source, then repairs membranes, hobs, joints and drainage — with rope access for upper levels.",
+  eyebrow="Balcony leaks · Melbourne & Victoria",
+  h1="Balcony leak <em>repairs</em>",
+  lead="A leaking balcony usually shows up as a stain or drip in the apartment below. We trace it to the source — membrane, drainage, door sill or joint — and fix it so it stays fixed.",
+  img=("svc-waterproofing", "Helmeted technician on ropes applying flashing tape and membrane around an opening", "40% 14%"),
+  body="""
+<h2>Common causes of balcony leaks</h2>
+<ul class="ticks">
+  <li><b>Failed or missing membrane</b> under tiles or coatings.</li>
+  <li><b>Door sills and hobs</b> — water getting under sliding doors into the unit.</li>
+  <li><b>Drainage</b> — blocked or poorly detailed floor wastes and overflows.</li>
+  <li><b>Planter boxes</b> — a frequent source of leaks into the units and car parks below.</li>
+  <li><b>Balustrade fixings, joints and penetrations</b> that let water track into the slab.</li>
+</ul>
+<h2>Investigate first, then waterproof</h2>
+<p>We start by confirming where the water is actually getting in, so you're not paying to re-waterproof a balcony that wasn't the problem. Then we carry out the right repair — from resealing joints and penetrations to new membranes, including torch-on membranes installed by our own crew.</p>
+<p>Because our team is rope access certified, we can reach balcony edges, slab edges and facade details on upper levels without scaffold.</p>
+""",
+  gallery=[("g-walkways", "Walkway & facade works"), ("job-02", "Hampton Quarter"), ("g-colour-block", "Kubix Apartments: composite panel install & caulking")],
+  faq=[
+   ("Water is coming through my ceiling from the balcony above — what now?", "Tell your strata manager and get the source investigated. We can inspect, confirm where the water is entering and provide findings and a scope for the repair."),
+   ("Do you have to remove all the tiles?", "Not always. Depending on the cause, some leaks can be fixed at the sill, drainage or joints. Where the membrane has failed, a full rebuild may be needed — we'll explain the options."),
+   ("Do you install torch-on membranes?", "Yes. We install torch-on (APP bitumen sheet) membranes with our own in-house crew."),
+   ("Where do you work?", AREA_SENTENCE),
+  ]),
+ dict(slug="strata-services", parent=None, nav="For strata managers",
+  title="Strata Building Maintenance & Leak Repairs Melbourne | Abseal",
+  desc="Rope access leak detection, glass replacement, facade repairs and anchor certification for strata managers and owners corporations across Melbourne — clear reports committees can approve.",
+  eyebrow="Strata &amp; owners corporations",
+  h1="For strata managers &amp; <em>owners corporations</em>",
+  lead="We work with some of Melbourne's leading strata management companies to diagnose and fix leaks, replace glass, repair facades and keep anchors certified — with clear findings, photos and scopes your committee can approve.",
+  img=("job-02", "Abseal technician on ropes on the facade of a high-rise residential building", "50% 40%"),
+  body="""
+<h2>What we do for strata</h2>
+<ul class="ticks">
+  <li><b><a href="/leak-detection">Leak investigations</a></b> — finding the true source of leaks into units and common areas.</li>
+  <li><b><a href="/glass-replacement">Glass replacement</a></b> — cracked or failed glazing on facades and balconies, by rope access.</li>
+  <li><b><a href="/window-leak-repairs">Window</a> and <a href="/balcony-leak-repairs">balcony</a> leak repairs</b></li>
+  <li><b><a href="/caulking">Facade resealing</a></b> — sealant replacement on windows, panels and joints.</li>
+  <li><b>Facade condition reports</b> — inspections with photos and recommendations for planning works.</li>
+  <li><b><a href="/height-safety">Anchor certification</a></b> — 12-monthly recertification and compliance records.</li>
+</ul>
+<h2>Built around how strata works</h2>
+<p>We know a committee needs to understand the problem before approving the fix. You get clear findings, photos and a written scope and price — obligation-free — that a strata manager can put straight in front of owners. When the work's done, it's documented.</p>
+<h2>No scaffold, less disruption</h2>
+<p>Rope access means residents aren't living behind scaffold for weeks, the footpath stays open, and costs stay down on multi-level buildings.</p>
+""",
+  gallery=[("job-02", "Hampton Quarter"), ("g-colour-block", "Kubix Apartments: composite panel install & caulking"), ("job-10", "CBD facade repairs")],
+  faq=[
+   ("Do you provide reports for owners corporation meetings?", "Yes. We provide clear findings with photos and a written scope and price that strata managers can present to the committee or owners."),
+   ("Can you attend site with the building manager?", "Yes. We regularly meet building and strata managers on site to inspect and scope works."),
+   ("Do you have insurance and SWMS?", "Yes. We prepare a SWMS for every job, and certificates of currency are available on request."),
+   ("Where do you work?", AREA_SENTENCE),
+  ]),
+]
+
+GUIDES = [
+ dict(slug="guides/roof-anchor-inspection", nav="How often do roof anchors need inspecting?",
+  title="How Often Do Roof Anchors Need Inspecting? A Guide for Victoria | Abseal",
+  desc="A plain-English guide for building and facility managers in Victoria: how often roof anchors and height safety systems need inspecting, what's on an anchor tag, and what happens if they're overdue.",
+  h1="How often do roof anchors need <em>inspecting</em>?",
+  lead="A plain-English guide for building, strata and facility managers in Victoria.",
+  img=("anchor-cap29", "Stainless eye anchor with a completed Abseal certification tag", "45% 42%"),
+  related=["height-safety", "rope-access", "strata-services"],
+  body="""
+<h2>The short answer: at least every 12 months</h2>
+<p>The Australian Standard for height safety equipment, AS/NZS 1891.4 (updated in 2025), calls for permanently installed anchors and height safety systems to be inspected by a competent person at intervals not exceeding 12 months — or more often if the manufacturer or the conditions on site require it. Portable equipment such as harnesses and ropes is inspected more often, typically every six months.</p>
+<p>For anchors used for industrial rope access, AS/NZS ISO 22846.2 also applies.</p>
+<h2>What an inspection involves</h2>
+<ul class="ticks">
+  <li><b>Visual and physical check</b> of each anchor, its fixing and the surrounding structure or roof sheeting.</li>
+  <li><b>Load testing</b> where the anchor type or its condition requires it.</li>
+  <li><b>Tagging</b> each anchor with its ID, rating, suitable uses and inspection date.</li>
+  <li><b>Recording</b> the results in the building's height safety or compliance register.</li>
+</ul>
+<h2>Reading an anchor tag</h2>
+<p>Every certified anchor should carry a tag. An Abseal tag shows the anchor ID, ultimate strength rating (for example 15&nbsp;kN), suitable uses (rope access, fall restraint or fall arrest), the certification date and the installer. If the date on the tag is more than 12 months old, the anchor shouldn't be used until it's reinspected.</p>
+<h2>What if your anchors are overdue?</h2>
+<p>Contractors who work at height — window cleaners, glaziers, roofers, maintenance and rope access crews — shouldn't use anchors that are out of certification. Overdue anchors can hold up maintenance, and leave the building owner exposed if something goes wrong. Getting them reinspected is usually quick, and we can do it alongside other work on the roof.</p>
+<h2>New anchors</h2>
+<p>If your roof has no anchors, or not enough to reach every part of the facade, we can install new ones to suit the building and the work, then test, tag and certify them.</p>
+<p><i>This guide is general information only. Your building's specific obligations depend on its systems, the manufacturer's instructions and how it's used.</i></p>
+""",
+  faq=[
+   ("How often do roof anchors need to be recertified?", "At least every 12 months under AS/NZS 1891.4, or more often if the manufacturer or site conditions require it."),
+   ("Who can inspect roof anchors?", "A competent person with the training and experience to inspect height safety systems. Abseal is led by an IRATA Level 3 rope access technician."),
+   ("Can contractors use anchors that are out of date?", "They shouldn't. If the tag shows the last inspection was more than 12 months ago, the anchor should be reinspected before it's used."),
+  ]),
+ dict(slug="guides/why-is-my-window-leaking", nav="Why is my window leaking?",
+  title="Why Is My Window Leaking? Common Causes in Apartments & Offices | Abseal",
+  desc="Why windows leak in multi-level buildings — failed sealant, glazing seals, frame joints, sills and drainage — what to check, and when to call in a specialist. A guide from Abseal Pty Ltd.",
+  h1="Why is my window <em>leaking</em>?",
+  lead="The common causes of window leaks in apartments and commercial buildings — and how to find the real one.",
+  img=("job-12", "Abseal technicians on ropes working on a curtain wall", "50% 35%"),
+  related=["window-leak-repairs", "leak-detection", "glass-replacement"],
+  body="""
+<h2>Where the water shows isn't always where it gets in</h2>
+<p>Water can enter through a joint well above a window and run down inside the wall or frame before it appears. That's why a window that's been "resealed" can keep leaking. The first job is always to confirm the real entry point.</p>
+<h2>The usual suspects</h2>
+<ul class="ticks">
+  <li><b>Perimeter sealant</b> — the joint between frame and wall. UV, movement and age make it crack, shrink or lose adhesion.</li>
+  <li><b>Glazing seals and gaskets</b> — the seals that hold the glass in the frame can perish or shrink over time.</li>
+  <li><b>Frame corners and joints</b> — leaking mitres let water into the frame itself.</li>
+  <li><b>Sills, hobs and flashings</b> — if the detail under the window wasn't built right, water finds its way in during heavy rain.</li>
+  <li><b>Blocked weep holes</b> — windows are designed to drain; if the drainage is blocked, water backs up inside.</li>
+  <li><b>Wind-driven rain</b> — leaks that only happen in storms from one direction often point to a specific joint or seal.</li>
+</ul>
+<h2>What you can check yourself</h2>
+<ul class="ticks">
+  <li>When does it leak — every rain, or only in storms from a certain direction?</li>
+  <li>Is there visible cracked or missing sealant around the outside of the frame?</li>
+  <li>Are the weep holes at the bottom of the frame clear?</li>
+  <li>Is there staining above the window, suggesting water from higher up?</li>
+</ul>
+<p>Take photos and note the dates — it helps a specialist find the cause faster.</p>
+<h2>When to call a specialist</h2>
+<p>If the window is above ground level, the leak keeps coming back, or water is getting into the wall or the unit below, it's time to get it investigated properly. On multi-level buildings we inspect and repair windows by rope access, without scaffold. See <a href="/window-leak-repairs">window leak repairs</a>.</p>
+""",
+  faq=[
+   ("Why does my window only leak in heavy storms?", "Wind-driven rain pushes water into joints and seals that stay dry in normal rain. It usually points to a specific failed seal or joint on the exposed side."),
+   ("Will silicone fix a leaking window?", "Only if failed sealant is the actual cause — and only if the old sealant is removed and the joint prepared properly. Sealing over the top rarely lasts."),
+   ("Who fixes leaking windows on apartment buildings?", "On multi-level buildings, a leak specialist with rope access can inspect and repair from outside without scaffold. Abseal does this across Melbourne and Victoria."),
+  ]),
+]
+
+ALL_BY_SLUG = {**SVC_BY_SLUG, **{t['slug']: t for t in TOPICS}}
+
+
 # ---------------------------------------------------------------- shared parts
 def header(home=False):
     p = "" if home else "/"
@@ -270,6 +461,8 @@ def footer(home=False):
           <li><a href="{p}#work">Our work</a></li>
           <li><a href="{p}#projects">Projects</a></li>
           <li><a href="{p}#about">About</a></li>
+          <li><a href="/strata-services">For strata managers</a></li>
+          <li><a href="/guides">Guides &amp; help</a></li>
           <li><a href="{p}#areas">Areas we service</a></li>
           <li><a href="{p}#faq">FAQ</a></li>
           <li><a href="/privacy">Privacy</a></li>
@@ -351,7 +544,7 @@ def head(title, desc, path, img, extra_ld):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/site.css?v=5">
+<link rel="stylesheet" href="/css/site.css?v=6">
 {('<link rel="preload" as="image" href="/img/' + img + '.webp">') if img else ''}
 {''.join('<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>' + chr(10) for ld in extra_ld)}</head>
 <body>
@@ -376,27 +569,30 @@ def img_tag(name, alt, pos="50% 50%", lazy=True, w=None, h=None):
 def service_page(s):
     path = "/" + s["slug"]
     others = [o for o in SERVICES if o is not s]
+    parent = SVC_BY_SLUG.get(s.get("parent")) if s.get("parent") else None
+    qslug = parent["slug"] if parent else (s["slug"] if s["slug"] in SVC_BY_SLUG else "")
     ld = [
         {"@context": "https://schema.org", "@type": "Service", "name": re.sub("<.*?>", "", html.unescape(s["h1"])),
          "serviceType": s["nav"], "description": s["desc"], "url": SITE + path,
          "provider": BUSINESS_REF | {"@type": "GeneralContractor", "name": "Abseal Pty Ltd", "telephone": PHONE_INTL, "url": SITE + "/"},
          "areaServed": [{"@type": "City", "name": "Melbourne"}, {"@type": "State", "name": "Victoria"}]},
         {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
-            {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
-            {"@type": "ListItem", "position": 2, "name": s["nav"], "item": SITE + path}]},
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"}] + ([{"@type": "ListItem", "position": 2, "name": parent["nav"], "item": SITE + "/" + parent["slug"]}] if parent else []) + [
+            {"@type": "ListItem", "position": 3 if parent else 2, "name": s["nav"], "item": SITE + path}]},
         faq_ld(s["faq"]),
     ]
     img, alt, pos = s["img"]
     gallery = "".join(f'<figure>{img_tag(n, c, "50% 50%")}<figcaption>{html.escape(c)}</figcaption></figure>' for n, c in s["gallery"])
     faq = "".join(f'      <details class="rv"><summary>{html.escape(q)}</summary><p>{html.escape(a)}</p></details>\n' for q, a in s["faq"])
     side_links = "".join(f'<li><a href="/{o["slug"]}">{html.escape(o["nav"])}</a></li>' for o in others)
-    quote_link = f"/?service={s['slug']}#contact"
+    quote_link = f"/?service={qslug}#contact" if qslug else "/#contact"
+    crumb_mid = f'<a href="/{parent["slug"]}">{html.escape(parent["nav"])}</a><span>/</span>' if parent else ""
     return head(s["title"], s["desc"], path, img, ld) + header() + f"""
 <main id="main">
 <div class="p-hero">
   <div class="wrap">
     <div>
-      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span>{html.escape(s["nav"])}</nav>
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span>{crumb_mid}{html.escape(s["nav"])}</nav>
       <p class="eyebrow">{s["eyebrow"]}</p>
       <h1>{s["h1"]}</h1>
       <p class="lead">{s["lead"]}</p>
@@ -485,6 +681,87 @@ def service_page(s):
 
 """ + footer() + COMMON_JS + "\n</body>\n</html>\n"
 
+
+def guide_page(g):
+    path = "/" + g["slug"]
+    img, alt, pos = g["img"]
+    ld = [
+        {"@context": "https://schema.org", "@type": "Article", "headline": re.sub("<.*?>", "", html.unescape(g["h1"])),
+         "description": g["desc"], "image": f"{SITE}/img/{img}.webp", "datePublished": TODAY, "dateModified": TODAY,
+         "author": {"@type": "Person", "name": "Michael Kostal", "jobTitle": "Managing Director, IRATA Level 3", "worksFor": BUSINESS_REF},
+         "publisher": BUSINESS_REF | {"@type": "Organization", "name": "Abseal Pty Ltd", "logo": f"{SITE}/img/abseal-logo.png"},
+         "mainEntityOfPage": SITE + path},
+        {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
+            {"@type": "ListItem", "position": 2, "name": "Guides", "item": SITE + "/guides"},
+            {"@type": "ListItem", "position": 3, "name": g["nav"], "item": SITE + path}]},
+        faq_ld(g["faq"]),
+    ]
+    faq = "".join(f'      <details class="rv"><summary>{html.escape(q)}</summary><p>{html.escape(a)}</p></details>\n' for q, a in g["faq"])
+    rel = "".join(f'<li><a href="/{r}">{html.escape(ALL_BY_SLUG[r]["nav"])}</a></li>' for r in g["related"])
+    return head(g["title"], g["desc"], path, img, ld) + header() + f"""
+<main id="main">
+<div class="p-hero">
+  <div class="wrap">
+    <div>
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/guides">Guides</a><span>/</span>Guide</nav>
+      <p class="eyebrow">Guide · Abseal Pty Ltd</p>
+      <h1>{g["h1"]}</h1>
+      <p class="lead">{g["lead"]}</p>
+      <p class="byline">By Michael Kostal, Managing Director (IRATA Level 3) · Updated {datetime.date.today().strftime("%B %Y")}</p>
+    </div>
+    <div class="p-hero-img">{img_tag(img, alt, pos, lazy=False)}</div>
+  </div>
+</div>
+<section class="p-body">
+  <div class="wrap">
+    <article class="prose">
+{g["body"]}
+    </article>
+    <aside class="side">
+      <div class="side-cta">
+        <h3>Need a hand?</h3>
+        <p>Talk to us about your building. Quotes are obligation-free.</p>
+        <a class="btn btn-orange" href="/#contact">Request a quote</a>
+        <a class="side-line" href="tel:0438757622">{ICON_PHONE}{PHONE}</a>
+        <a class="side-line" href="{MAILTO}">{ICON_MAIL}{EMAIL}</a>
+      </div>
+      <div class="side-list"><h3>Related</h3><ul>{rel}</ul></div>
+    </aside>
+  </div>
+</section>
+<section class="faq">
+  <div class="wrap">
+    <div class="sec-head rv"><div class="tick" aria-hidden="true"></div><h2>Quick answers</h2></div>
+    <div class="faq-list">
+{faq}    </div>
+  </div>
+</section>
+</main>
+
+""" + footer() + COMMON_JS + "\n</body>\n</html>\n"
+
+def guides_index():
+    items = "".join(f'<div class="why-card"><b><a href="/{g["slug"]}" style="text-decoration:none">{html.escape(g["nav"])}</a></b><span>{html.escape(g["desc"])}</span></div>' for g in GUIDES)
+    tops = "".join(f'<div class="why-card"><b><a href="/{t["slug"]}" style="text-decoration:none">{html.escape(t["nav"])}</a></b><span>{html.escape(t["desc"])}</span></div>' for t in TOPICS)
+    body = f"""
+<main id="main">
+<div class="p-hero"><div class="wrap" style="grid-template-columns:1fr"><div>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span>Guides</nav>
+  <h1>Guides &amp; <em>help</em></h1>
+  <p class="lead">Straight answers on leaks, glazing and height safety from the team at Abseal.</p>
+</div></div></div>
+<section><div class="wrap">
+  <div class="sec-head"><div class="tick" aria-hidden="true"></div><h2>Guides</h2></div>
+  <div class="why-grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr))">{items}</div>
+  <div class="sec-head" style="margin-top:64px"><div class="tick" aria-hidden="true"></div><h2>Common problems we fix</h2></div>
+  <div class="why-grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr))">{tops}</div>
+</div></section>
+</main>
+
+"""
+    return head("Guides — Leaks, Glazing & Height Safety | Abseal Pty Ltd", "Plain-English guides on window and building leaks, glass replacement and roof anchor inspections from Abseal Pty Ltd, Melbourne.", "/guides", None, []) + header() + body + footer() + COMMON_JS + "\n</body>\n</html>\n"
+
 def privacy_page():
     body = f"""
 <main id="main">
@@ -519,21 +796,40 @@ def privacy_page():
     return head("Privacy | Abseal Pty Ltd", "How Abseal Pty Ltd handles information sent through abseal.com.au.", "/privacy", None, []) + header() + body + footer() + COMMON_JS + "\n</body>\n</html>\n"
 
 def sitemap():
-    urls = [("/", "1.0")] + [("/" + s["slug"], "0.9") for s in SERVICES] + [("/privacy", "0.3")]
-    rows = "".join(f"  <url><loc>{SITE}{u}</loc><lastmod>{TODAY}</lastmod><priority>{p}</priority></url>\n" for u, p in urls)
-    return f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{rows}</urlset>\n'
+    urls = [("/", "1.0")] + [("/" + s["slug"], "0.9") for s in SERVICES] + [("/" + t["slug"], "0.8") for t in TOPICS] + [("/guides", "0.6")] + [("/" + g["slug"], "0.6") for g in GUIDES] + [("/privacy", "0.3")]
+    rows = []
+    for u, pr in urls:
+        f = ROOT / ("index.html" if u == "/" else u.lstrip("/") + ".html")
+        imgs = []
+        if f.exists():
+            txt = f.read_text()
+            for m in re.finditer(r'<img src="/?(img/[^"?]+\.(?:webp|jpg|png))"[^>]*?alt="([^"]*)"', txt):
+                src, alt = m.group(1), m.group(2)
+                if "logo" in src or src in [i[0] for i in imgs]: continue
+                imgs.append((src, alt))
+        im = "".join(f"<image:image><image:loc>{SITE}/{src}</image:loc></image:image>" for src, alt in imgs[:20])
+        rows.append(f"  <url><loc>{SITE}{u}</loc><lastmod>{TODAY}</lastmod><priority>{pr}</priority>{im}</url>\n")
+    return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n' + "".join(rows) + "</urlset>\n"
 
 def llms():
     lines = ["# Abseal Pty Ltd", "",
              "> Victorian rope access company (est. 2010, based in Boronia VIC) specialising in glass replacement and leak detection, plus caulking and sealants, waterproofing and height safety anchor inspection and certification. Partners with leading Melbourne glass replacement and strata companies. Services Melbourne and all of Victoria.",
              "", f"Phone: {PHONE} · Email: {EMAIL} · ABN 65 140 317 577", "", "## Services", ""]
     lines += [f"- [{s['nav']}]({SITE}/{s['slug']}): {s['desc']}" for s in SERVICES]
+    lines += ["", "## Common problems", ""] + [f"- [{t['nav']}]({SITE}/{t['slug']}): {t['desc']}" for t in TOPICS]
+    lines += ["", "## Guides", ""] + [f"- [{g['nav']}]({SITE}/{g['slug']}): {g['desc']}" for g in GUIDES]
     lines += ["", "## Company", "", f"- [Home]({SITE}/): overview, projects, FAQ and enquiry form", f"- [Privacy]({SITE}/privacy)", ""]
     return "\n".join(lines)
 
 def main():
     for s in SERVICES:
         (ROOT / f"{s['slug']}.html").write_text(service_page(s))
+    for t in TOPICS:
+        (ROOT / f"{t['slug']}.html").write_text(service_page(t))
+    (ROOT / "guides").mkdir(exist_ok=True)
+    for g in GUIDES:
+        (ROOT / f"{g['slug']}.html").write_text(guide_page(g))
+    (ROOT / "guides.html").write_text(guides_index())
     (ROOT / "privacy.html").write_text(privacy_page())
     (ROOT / "sitemap.xml").write_text(sitemap())
     (ROOT / "llms.txt").write_text(llms())

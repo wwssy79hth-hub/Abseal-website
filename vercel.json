@@ -2,21 +2,135 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
-    { "source": "/index", "destination": "/", "permanent": true },
-    { "source": "/services/glass-replacement", "destination": "/glass-replacement", "permanent": true },
-    { "source": "/glass", "destination": "/glass-replacement", "permanent": true },
-    { "source": "/leaks", "destination": "/leak-detection", "permanent": true },
-    { "source": "/anchors", "destination": "/height-safety", "permanent": true }
+    {
+      "source": "/index",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/services/glass-replacement",
+      "destination": "/glass-replacement",
+      "permanent": true
+    },
+    {
+      "source": "/glass",
+      "destination": "/glass-replacement",
+      "permanent": true
+    },
+    {
+      "source": "/leaks",
+      "destination": "/leak-detection",
+      "permanent": true
+    },
+    {
+      "source": "/anchors",
+      "destination": "/height-safety",
+      "permanent": true
+    },
+    {
+      "source": "/home/:id",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/about-us/:id",
+      "destination": "/#about",
+      "permanent": true
+    },
+    {
+      "source": "/abseiling-rope-access/:id",
+      "destination": "/rope-access",
+      "permanent": true
+    },
+    {
+      "source": "/caulking-and-sealing/:id",
+      "destination": "/caulking",
+      "permanent": true
+    },
+    {
+      "source": "/contact-us/:id",
+      "destination": "/#contact",
+      "permanent": true
+    },
+    {
+      "source": "/photo-gallery/:id",
+      "destination": "/#work",
+      "permanent": true
+    },
+    {
+      "source": "/testimonials/:id",
+      "destination": "/#about",
+      "permanent": true
+    },
+    {
+      "source": "/about-us",
+      "destination": "/#about",
+      "permanent": true
+    },
+    {
+      "source": "/contact-us",
+      "destination": "/#contact",
+      "permanent": true
+    },
+    {
+      "source": "/photo-gallery",
+      "destination": "/#work",
+      "permanent": true
+    },
+    {
+      "source": "/abseiling-rope-access",
+      "destination": "/rope-access",
+      "permanent": true
+    },
+    {
+      "source": "/caulking-and-sealing",
+      "destination": "/caulking",
+      "permanent": true
+    }
   ],
   "headers": [
-    { "source": "/img/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000, immutable" }] },
-    { "source": "/css/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }] },
-    { "source": "/(.*)", "headers": [
-      { "key": "Strict-Transport-Security", "value": "max-age=31536000" },
-      { "key": "X-Content-Type-Options", "value": "nosniff" },
-      { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
-      { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-      { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=(), interest-cohort=()" }
-    ] }
+    {
+      "source": "/img/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/css/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=31536000"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), interest-cohort=()"
+        }
+      ]
+    }
   ]
 }
