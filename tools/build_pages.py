@@ -88,7 +88,7 @@ SERVICES = [
 <h2>Where leaks usually come from</h2>
 <ul class="ticks">
   <li>Windows, glazing seals and gaskets</li>
-  <li>Curtain wall joints and facade panels</li>
+  <li><a href="/curtain-wall-leak-repairs">Curtain wall</a> joints and facade panels</li>
   <li>Skylights, atriums and glazed roofs</li>
   <li>Roof penetrations, flashings and box gutters</li>
   <li>Balconies, planter boxes and membranes</li>
@@ -96,7 +96,7 @@ SERVICES = [
 </ul>
 <p>Because so many leaks start at the glazing, our <a href="/glass-replacement">glass replacement</a> experience is a big part of finding the true source — and of making sure the fix lasts.</p>
 <h2>Specific leak problems</h2>
-<p>More on the leaks we fix most often: <a href="/window-leak-repairs">window leaks</a>, <a href="/roof-leak-repairs">roof leaks</a>, <a href="/gutter-leak-repairs">box gutter leaks</a>, <a href="/skylight-leak-repairs">skylight and atrium leaks</a> and <a href="/balcony-leak-repairs">balcony leaks</a>. Or read our guide, <a href="/guides/why-is-my-window-leaking">why is my window leaking?</a></p>
+<p>More on the leaks we fix most often: <a href="/window-leak-repairs">window leaks</a>, <a href="/curtain-wall-leak-repairs">curtain wall leaks</a>, <a href="/roof-leak-repairs">roof leaks</a>, <a href="/gutter-leak-repairs">box gutter leaks</a>, <a href="/skylight-leak-repairs">skylight and atrium leaks</a> and <a href="/balcony-leak-repairs">balcony leaks</a>. Or read our guide, <a href="/guides/why-is-my-window-leaking">why is my window leaking?</a></p>
 """,
   gallery=[("job-03", "Melbourne Central tower atrium: night works"), ("job-10", "CBD facade repairs"), ("g-sew", "South East Water building")],
   faq=[
@@ -127,6 +127,7 @@ SERVICES = [
 </ul>
 <h2>It's not just how you seal — it's what you seal with</h2>
 <p>A joint is only as good as the product in it and the preparation behind it. We remove failed sealant, prepare the joint properly and select a sealant that's compatible with the substrates, suits the movement in the joint and has the bond strength the job needs. Where sealant is doing structural work, that's non-negotiable.</p>
+<p>Builder or fit-out contractor? See <a href="/internal-caulking">internal &amp; finishing caulking</a>.</p>
 """,
   gallery=[("g-stairs", "Internal caulking, Cbus head office CBD"), ("g-colour-block", "Kubix Apartments: composite panel install & caulking"), ("job-08", "Inner-city facade sealing")],
   faq=[
@@ -162,7 +163,7 @@ SERVICES = [
 </ul>
 <h2>Standards and reporting</h2>
 <p>Rope access and fall arrest anchors are certified to AS/NZS ISO 22846.2 and the AS/NZS 1891 series. You get clear reporting on what was inspected, what passed, and anything that needs attention — in a form your building manager or facility manager can act on.</p>
-<p>Building or facility manager? Read our guide: <a href="/guides/roof-anchor-inspection">how often do roof anchors need inspecting?</a></p>
+<p>Building or facility manager? Read our guides: <a href="/guides/roof-anchor-inspection">how often do roof anchors need inspecting?</a> and <a href="/guides/roof-anchor-certification-cost">how much does roof anchor certification cost?</a></p>
 """,
   gallery=[("hs-staticline-install", "New static line install: fitting the end anchor"),
            ("hs-staticline-anchor", "New static line install: intermediate anchor"),
@@ -244,11 +245,11 @@ SVC_BY_SLUG = {s["slug"]: s for s in SERVICES}
 # ---------------------------------------------------------------- targeted problem pages
 TOPICS = [
  dict(slug="window-leak-repairs", parent="leak-detection", nav="Window leak repairs",
-  title="Window Leak Repairs Melbourne — Apartments & Commercial | Abseal",
-  desc="Leaking windows in apartments and commercial buildings fixed at the source. Abseal finds why water is getting past the glazing, then reseals, repairs or replaces — by rope access, no scaffold.",
-  eyebrow="Window leaks · Melbourne & Victoria",
-  h1="Window leak <em>repairs</em>",
-  lead="Water coming in around a window is one of the most common leaks we fix — and one of the most commonly misdiagnosed. We find out exactly why it's leaking, then fix it properly, inside and out.",
+  title="Window Leak Repairs Melbourne — High-Rise Apartments & Commercial | Abseal",
+  desc="High-rise apartment and commercial window leaks fixed at the source across Melbourne. Abseal finds why water is getting past the glazing, then reseals, repairs or replaces by rope access, with no scaffold.",
+  eyebrow="High-rise &amp; apartment window leaks · Melbourne",
+  h1="Apartment &amp; high-rise window leak <em>repairs</em>",
+  lead="Water coming in around a window is one of the most common leaks we fix in apartment and commercial buildings, and one of the most commonly misdiagnosed. We find out exactly why it's leaking, then fix it properly, inside and out, from any floor.",
   img=("job-12", "Abseal technicians on ropes working on a curtain wall", "50% 40%"),
   body="""
 <h2>Why windows leak</h2>
@@ -262,7 +263,8 @@ TOPICS = [
 </ul>
 <h2>How we fix them</h2>
 <p>We inspect the window from inside and, by rope access, from outside — without scaffold. Once we've confirmed the cause, we carry out the right repair: cutting out and replacing failed sealant, resealing glazing, repairing hobs and flashings, or arranging <a href="/glass-replacement">glass replacement</a> where the unit itself has failed. We guarantee our work and workmanship.</p>
-<p>For apartment buildings, we can report back to the strata manager with photos and a clear scope, so the owners corporation can approve the work with confidence.</p>
+<p>For apartment buildings, we can report back to the strata manager with photos and a clear scope, so the owners corporation can approve the work with confidence. Not sure whether the owner or the owners corporation is responsible? Read <a href="/guides/leaking-apartment-window-who-pays">leaking apartment window: who pays?</a></p>
+<p>Leaks in glazed facades on office and commercial towers are covered on our <a href="/curtain-wall-leak-repairs">curtain wall leak repairs</a> page.</p>
 """,
   gallery=[("job-08", "Inner-city facade sealing"), ("job-10", "CBD facade repairs"), ("g-triangles", "NAB building, Docklands")],
   faq=[
@@ -294,7 +296,10 @@ TOPICS = [
 <h2>Safe access, documented</h2>
 <p>Where a skylight needs anchors for safe access, we can install, test and certify them — see <a href="/height-safety">height safety &amp; anchor certification</a>. Every job comes with a SWMS and clear reporting.</p>
 """,
-  gallery=[("job-03", "Melbourne Central tower atrium: night works"), ("job-07", "AAMI Park canopy"), ("job-05", "AAMI Park roof works")],
+  gallery=[("chad-barrel", "Chadstone: barrel-vault skylight leak repairs", "50% 42%", "Abseal technician resealing a curved barrel-vault skylight at Chadstone Shopping Centre"),
+           ("chad-recaulk", "Chadstone: skylight recaulking", "50% 45%", "Two Abseal technicians recaulking a sloped skylight at Chadstone Shopping Centre"),
+           ("chad-caulk-bar", "Chadstone: glazing bar re-seal", "50% 35%", "Fresh sealant being run along a skylight glazing bar at Chadstone"),
+           ("job-03", "Melbourne Central tower atrium: night works"), ("job-07", "AAMI Park canopy"), ("job-05", "AAMI Park roof works")],
   faq=[
    ("How much does skylight repair cost?", "It depends on what's failed and how hard the skylight is to reach. Resealing a few joints costs far less than replacing glazing or rebuilding flashings, and access over a large glazed roof is a big part of the price. We inspect first and give an obligation-free quote."),
    ("Can you repair a skylight while the shopping centre stays open?", "Often, yes. We can plan the work around trading hours, including night works where the area below needs to stay open during the day."),
@@ -402,6 +407,78 @@ TOPICS = [
    ("Do you guarantee roof leak repairs?", "We guarantee our work and workmanship on every repair we carry out."),
    ("Where do you work?", AREA_SENTENCE),
   ]),
+ dict(slug="curtain-wall-leak-repairs", parent="leak-detection", nav="Curtain wall leak repairs",
+  title="Curtain Wall Leak Repairs Melbourne — Glazed Facades | Abseal",
+  desc="Leaking curtain walls and glazed facades on Melbourne office and apartment towers. Failed weather seals, pressure plates, gaskets, stack joints and drainage found and fixed by rope access, without scaffold.",
+  eyebrow="Curtain wall leaks · Melbourne & Victoria",
+  h1="Curtain wall leak <em>repairs</em>",
+  lead="A curtain wall is a drained, engineered system. When one leaks, the answer is rarely a bead of silicone over the top. We work out which part of the system has failed, fix that part, and do it on ropes without scaffold.",
+  img=("job-12", "Abseal technicians on ropes working on a glazed curtain wall", "50% 40%"),
+  body="""
+<h2>How curtain walls leak</h2>
+<ul class="ticks">
+  <li><b>Weather seals</b>: the external silicone joints between glass and frame, or between units, have lost adhesion, cracked or weathered.</li>
+  <li><b>Pressure plates and cover caps</b>: loose fixings or tired gaskets under the plate let wind-driven rain past the outer seal.</li>
+  <li><b>Glazing gaskets</b>: wedge and backing gaskets shrink with age and pull back from the corners.</li>
+  <li><b>Stack and splice joints</b>: the movement joints between floors and between frame sections take the most movement and fail first.</li>
+  <li><b>Drainage and weep paths</b>: blocked, or sealed over by an earlier "repair", so water can't get back out.</li>
+  <li><b>Interfaces</b>: where the curtain wall meets slab edges, spandrels, roofs, cladding and louvres.</li>
+</ul>
+<h2>Why sealing over the top often makes it worse</h2>
+<p>Most curtain walls are designed to let a little water into the frame and drain it straight back out. Running silicone across weep holes or drainage paths traps that water in the frame, and it ends up inside the building instead. That's why a curtain wall that's been "resealed" can leak worse than before. We trace the leak to the component that's failed and repair it in a way that suits the system.</p>
+<h2>How we fix them</h2>
+<p>We inspect from inside and, by rope access, from outside the facade, and test where needed to confirm the entry point before we quote. Depending on what we find, the repair may be cutting out and replacing weather seals, re-gasketing, re-fixing pressure plates, resealing stack joints, clearing drainage, or <a href="/glass-replacement">replacing failed glass units and spandrels</a> with our glass replacement partners.</p>
+<h2>The right sealant for the joint</h2>
+<p>Curtain wall joints move, take full sun and often sit beside structural silicone. The sealant has to be compatible with what's already there, low enough in modulus to handle the movement, and UV stable for the exposure. Choosing the wrong product is an expensive mistake on a facade, and it's where our <a href="/caulking">sealant knowledge</a> earns its keep.</p>
+<h2>For building and facility managers</h2>
+<p>You get clear findings with photos, a written scope and an obligation-free price, and we guarantee our work and workmanship. Related: <a href="/window-leak-repairs">window leak repairs</a> and <a href="/leak-detection">leak detection</a>.</p>
+""",
+  gallery=[("svc-glazing", "Sealing a glazed curtain wall above a CBD intersection", "35% 60%", "Two helmeted Abseal technicians sealing a glazed curtain wall high above a busy intersection"),
+           ("g-triangles", "NAB building, Docklands"), ("job-10", "CBD facade repairs")],
+  faq=[
+   ("Can a leaking curtain wall be fixed without scaffold?", "Usually, yes. Our rope access teams work directly on the facade from roof anchors, so there's no scaffold or swing stage to set up for most curtain wall repairs."),
+   ("Why does our curtain wall only leak in storms?", "Wind-driven rain pushes water past seals and gaskets that stay dry in normal rain, and can overwhelm the drainage inside the frame. It usually points to a specific failed seal, gasket or stack joint on the exposed side."),
+   ("Will resealing the outside fix a curtain wall leak?", "Only if the outer seal is actually the problem. If the leak is through a gasket, stack joint or blocked drainage, sealing over the top can trap water and make things worse. We confirm the cause first."),
+   ("Can you replace curtain wall glass as well?", "Yes. Glass replacement is core work for us, and we partner with leading Melbourne glass replacement companies to replace failed glass units and spandrels by rope access."),
+   ("Where do you work?", AREA_SENTENCE),
+  ]),
+ dict(slug="internal-caulking", parent="caulking", nav="Internal caulking",
+  title="Internal Caulking Melbourne — Fit-Out & Finishing Caulking | Abseal",
+  desc="Internal and finishing caulking for Melbourne builders, fit-out contractors and facility managers: joinery, skirtings, wet areas, glazed partitions, floor joints and fire-rated sealing, finished to handover standard.",
+  eyebrow="Internal caulking · Melbourne & Victoria",
+  h1="Internal &amp; finishing <em>caulking</em>",
+  lead="Internal caulking is one of the last things done before handover, and one of the first things people notice when it's done badly. It's a major part of our work, and we do it to the standard of a fine finishing trade.",
+  img=("g-stairs", "Abseal technicians caulking a feature stairwell at Cbus head office, Melbourne CBD", "50% 50%"),
+  body="""
+<h2>Finishing caulking for builders and fit-outs</h2>
+<p>Abseal is one of a small handful of Melbourne companies doing internal finishing caulking at this level. Every one of our technicians is trained as a caulker before anything else, so the same people who seal facades at height also deliver clean, precise joints inside the building. We work for builders, head contractors, fit-out companies and facility managers on offices, apartments and commercial projects.</p>
+<h2>Internal joints we seal</h2>
+<ul class="ticks">
+  <li><b>Joinery and benchtops</b>: kitchens, vanities, reception desks and built-in joinery.</li>
+  <li><b>Skirtings, architraves and wall junctions</b>: clean lines where finishes meet.</li>
+  <li><b>Wet areas</b>: showers, vanities, kitchens and laundries, with sanitary sealants suited to wet conditions.</li>
+  <li><b>Glazed partitions and shopfronts</b>: internal glazing perimeters and frames.</li>
+  <li><b>Floor and movement joints</b>: trafficable sealants for joints that take foot traffic.</li>
+  <li><b>Fire-rated joints and penetrations</b>: fire-rated sealants where the building needs them.</li>
+</ul>
+<h2>What makes finishing caulking look right</h2>
+<ul class="ticks">
+  <li><b>Preparation</b>: clean, dry joints, primed where the product needs it, and masked for crisp edges.</li>
+  <li><b>The right product</b>: paintable products where the joint will be painted, sanitary silicone in wet areas, and colours chosen to suit the finishes.</li>
+  <li><b>Joint sizing</b>: backing rod and the right depth so the sealant can move without tearing.</li>
+  <li><b>A consistent finish</b>: neat, even tooling from one end of the job to the other.</li>
+</ul>
+<h2>Fixing defects before handover</h2>
+<p>We regularly cut out and redo caulking that's been rejected on a defects inspection, and we can work around other trades and tight handover dates. For external facade and glazing joints, see <a href="/caulking">caulking &amp; sealant replacement</a>.</p>
+""",
+  gallery=[("g-stairs", "Internal caulking, Cbus head office CBD"), ("g-colour-block", "Kubix Apartments: composite panel install & caulking")],
+  faq=[
+   ("Do you do internal caulking for builders and fit-outs?", "Yes. It's a major part of our work. We do internal finishing caulking for builders, head contractors, fit-out companies and facility managers across Melbourne."),
+   ("Can you redo caulking that failed a defects inspection?", "Yes. We cut out defective caulking, prepare the joint properly and reseal it to a clean, consistent finish."),
+   ("Do you use paintable sealant?", "Where the joint will be painted, yes. We choose the product to suit the joint, the finish and the conditions, including sanitary sealants for wet areas."),
+   ("Do you do fire-rated sealing inside buildings?", "Yes. We apply fire-rated sealants to joints and penetrations as part of our sealant work."),
+   ("Where do you work?", AREA_SENTENCE),
+  ]),
  dict(slug="strata-services", parent=None, nav="For strata managers",
   title="Strata Building Maintenance & Leak Repairs Melbourne | Abseal",
   desc="Rope access leak detection, glass replacement, facade repairs and anchor certification for strata managers and owners corporations across Melbourne — clear reports committees can approve.",
@@ -423,6 +500,8 @@ TOPICS = [
 <p>We know a committee needs to understand the problem before approving the fix. You get clear findings, photos and a written scope and price — obligation-free — that a strata manager can put straight in front of owners. When the work's done, it's documented.</p>
 <h2>No scaffold, less disruption</h2>
 <p>Rope access means residents aren't living behind scaffold for weeks, the footpath stays open, and costs stay down on multi-level buildings.</p>
+<h2>Who pays for the leak?</h2>
+<p>Owners and committees often ask us this first. Our guide <a href="/guides/leaking-apartment-window-who-pays">leaking apartment window: who pays?</a> explains how the plan of subdivision and the source of the leak decide it in Victoria.</p>
 """,
   gallery=[("job-02", "Hampton Quarter"), ("g-colour-block", "Kubix Apartments: composite panel install & caulking"), ("job-10", "CBD facade repairs")],
   faq=[
@@ -536,6 +615,92 @@ GUIDES = [
    ("Why does my window only leak in heavy storms?", "Wind-driven rain pushes water into joints and seals that stay dry in normal rain. It usually points to a specific failed seal or joint on the exposed side."),
    ("Will silicone fix a leaking window?", "Only if failed sealant is the actual cause — and only if the old sealant is removed and the joint prepared properly. Sealing over the top rarely lasts."),
    ("Who fixes leaking windows on apartment buildings?", "On multi-level buildings, a leak specialist with rope access can inspect and repair from outside without scaffold. Abseal does this across Melbourne and Victoria."),
+  ]),
+ dict(slug="guides/leaking-apartment-window-who-pays", nav="Leaking apartment window: who pays?",
+  title="Leaking Apartment Window: Who Pays? Owner or Owners Corporation (Victoria) | Abseal",
+  desc="Who is responsible for a leaking apartment window in Victoria, the owners corporation or the lot owner? How the plan of subdivision and the source of the leak decide it, and what to do next.",
+  h1="Leaking apartment window: who <em>pays</em>?",
+  lead="A plain-English guide for apartment owners, tenants and strata managers in Victoria.",
+  img=("job-12", "Abseal technicians on ropes inspecting windows on a multi-level building", "50% 35%"),
+  related=["window-leak-repairs", "strata-services", "leak-detection"],
+  body="""
+<h2>The short answer: it depends on what's leaking</h2>
+<p>In Victoria, the owners corporation must repair and maintain the common property (Owners Corporations Act 2006, section 46). Each lot owner looks after their own lot. So the real question isn't "whose window is it?" but "which part of the building has failed, and who owns that part?"</p>
+<h2>Step 1: check the plan of subdivision</h2>
+<p>The plan of subdivision shows where each lot ends and the common property begins. Older plans often put the boundary at the centre line of the walls; many newer plans use the building line or the inside face of the wall. That detail decides whether the window frame and glass belong to the lot or are common property.</p>
+<p>Where external walls and windows sit outside the lot boundary, they're usually common property and the owners corporation's responsibility. Your strata manager can check the plan for you, or you can order a copy from LANDATA.</p>
+<h2>Step 2: find the real source of the leak</h2>
+<p>The window is often not the culprit. Water that shows up at a window can come from:</p>
+<ul class="ticks">
+  <li><b>The sealant</b> around the outside of the frame.</li>
+  <li><b>The glazing seals</b> that hold the glass in the frame.</li>
+  <li><b>The sill or hob</b> under the window, or the flashing beneath it.</li>
+  <li><b>A balcony or planter box</b> above.</li>
+  <li><b>Slab edge joints, cladding or the roof</b> higher up the building.</li>
+  <li><b>Another apartment</b>, such as a failed shower or a balcony that belongs to the lot above.</li>
+</ul>
+<p>If the water gets in through common property, the owners corporation is usually responsible even though the damage shows inside a lot. If it comes from inside another lot, that owner may be responsible instead.</p>
+<h2>Step 3: report it in writing</h2>
+<ul class="ticks">
+  <li>Email the strata manager (or your landlord or agent if you rent).</li>
+  <li>Include photos, dates, and what the weather was doing: every rain, or only storms from one direction.</li>
+  <li>Ask for the source to be investigated before anyone starts patching.</li>
+  <li>Keep a record of any damage to ceilings, walls, carpets and belongings.</li>
+</ul>
+<p>Lot owners generally can't repair or alter common property themselves without the owners corporation's say-so, so don't get your own contractor to reseal the outside of the building without checking first.</p>
+<h2>Why an investigation settles the argument</h2>
+<p>Most disputes about who pays come down to what's actually leaking. An investigation report that shows the entry point, with photos, lets the strata manager, committee and owners see which part of the building has failed and approve the right repair. We inspect from outside by rope access, so you don't need scaffold just to get an answer. See <a href="/window-leak-repairs">window leak repairs</a>.</p>
+<h2>If you still can't agree</h2>
+<p>Start with your owners corporation's internal dispute process. If that doesn't resolve it, Consumer Affairs Victoria can help with dispute resolution, and owners corporation disputes can be taken to VCAT.</p>
+<p><i>This guide is general information, not legal advice. Responsibility depends on your plan of subdivision, your owners corporation's rules and the facts of the leak. For advice on your situation, talk to your strata manager or a lawyer.</i></p>
+""",
+  faq=[
+   ("Is a leaking apartment window the owners corporation's responsibility?", "Often, when the window sits in an external wall that's common property on the plan of subdivision. But it depends on the plan and on where the water is actually getting in, so check both."),
+   ("Can I get the outside of my window resealed myself?", "Generally not without the owners corporation's approval if the window or wall is common property. Report it to your strata manager first."),
+   ("The leak is coming from the apartment above. Who pays?", "If the water comes from something that belongs to that lot, such as a shower or a balcony that's part of their lot, that owner may be responsible. If it comes through common property, it's usually the owners corporation."),
+   ("How do we find out where the water is coming from?", "Get the leak investigated before any repair is done. Abseal inspects from inside and, by rope access, from outside, then reports the entry point with photos."),
+  ]),
+ dict(slug="guides/roof-anchor-certification-cost", nav="How much does roof anchor certification cost?",
+  title="Roof Anchor Certification Cost in Melbourne (2026 Guide) | Abseal",
+  desc="What affects the cost of roof anchor inspection and certification in Melbourne: number of anchors and static lines, access, load testing, repairs and reporting. A 2026 guide for building, strata and facility managers.",
+  h1="How much does roof anchor certification <em>cost</em>?",
+  lead="What drives the price of inspecting and recertifying roof anchors and height safety systems in Melbourne, and how to keep it down.",
+  img=("anchor-cap29", "Stainless eye anchor with a completed Abseal certification tag", "45% 42%"),
+  related=["height-safety", "guides/roof-anchor-inspection", "strata-services"],
+  body="""
+<h2>The short answer</h2>
+<p>Recertifying a typical set of roof anchors is usually a routine job done in a single visit. The price mostly depends on how many anchors and lines there are, how easy they are to get to, and whether any need load testing, repair or replacement.</p>
+<h2>What affects the cost</h2>
+<ul class="ticks">
+  <li><b>How many anchors and systems</b>: a handful of eyebolt anchors is very different from a large roof with static lines, ladder brackets and davit bases.</li>
+  <li><b>Type of system</b>: eyebolt anchors, top-mount surface anchors, static lines and other fixed equipment each need checking in their own way.</li>
+  <li><b>Getting to them</b>: anchors reached through an internal roof hatch are quick. Anchors on parapets, facades or separate roof levels take longer.</li>
+  <li><b>Load testing</b>: where the anchor type or its condition calls for it, anchors are pull tested on site with a hydraulic tester.</li>
+  <li><b>Condition</b>: corroded, damaged or non-compliant anchors need replacing, and the roof needs to be made watertight where old fixings come out.</li>
+  <li><b>Records</b>: whether there's an up-to-date roof plan and register, or whether everything has to be found and documented from scratch.</li>
+</ul>
+<h2>How to keep the cost down</h2>
+<ul class="ticks">
+  <li>Keep your height safety register and roof plan up to date, so the inspector isn't hunting for anchors.</li>
+  <li>Don't let certification lapse. Overdue anchors can hold up window cleaning, glazing and roof maintenance.</li>
+  <li>Combine recertification with other roof work, like leak repairs or gutter cleaning, to save a separate visit.</li>
+  <li>Fix failed items promptly, rather than paying to re-inspect the same defects next year.</li>
+</ul>
+<h2>What you should get for your money</h2>
+<ul class="ticks">
+  <li>Every anchor inspected and tagged with its ID, rating, suitable uses and certification date.</li>
+  <li>A written report of what passed and what didn't, with photos.</li>
+  <li>Your compliance register updated.</li>
+  <li>A clear quote for anything that needs repair or replacement.</li>
+</ul>
+<h2>Getting a quote</h2>
+<p>Send us the address, roughly how many anchors and lines there are, and your existing register or roof plan if you have one. We'll come back with an obligation-free price. See <a href="/height-safety">height safety &amp; anchor certification</a>, or read <a href="/guides/roof-anchor-inspection">how often roof anchors need inspecting</a>.</p>
+<p><i>This guide is general information. Every roof is different, and the only reliable price is a quote for your building.</i></p>
+""",
+  faq=[
+   ("How much does it cost to recertify roof anchors?", "It depends on how many anchors and lines there are, how easy they are to reach, whether any need load testing, and whether any have failed. Send us the address and a rough count for an obligation-free quote."),
+   ("Is it cheaper to certify anchors at the same time as other work?", "Usually, yes. Combining recertification with other roof work saves a separate visit and set-up."),
+   ("What happens if an anchor fails inspection?", "It's tagged out of service so nobody uses it, and we quote to repair or replace it. Where an old anchor is removed, we patch and seal the roof so it can't leak."),
   ]),
 ]
 
@@ -686,7 +851,7 @@ def head(title, desc, path, img, extra_ld):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/site.css?v=6">
+<link rel="stylesheet" href="/css/site.css?v=7">
 {('<link rel="preload" as="image" href="/img/' + img + '.webp">') if img else ''}
 {''.join('<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>' + chr(10) for ld in extra_ld)}</head>
 <body>
@@ -724,7 +889,7 @@ def service_page(s):
         faq_ld(s["faq"]),
     ]
     img, alt, pos = s["img"]
-    gallery = "".join(f'<figure>{img_tag(n, c, (p or ["50% 50%"])[0])}<figcaption>{html.escape(c)}</figcaption></figure>' for n, c, *p in s["gallery"])
+    gallery = "".join(f'<figure>{img_tag(n, p[1] if len(p) > 1 else c, (p or ["50% 50%"])[0])}<figcaption>{html.escape(c)}</figcaption></figure>' for n, c, *p in s["gallery"])
     faq = "".join(f'      <details class="rv"><summary>{html.escape(q)}</summary><p>{html.escape(a)}</p></details>\n' for q, a in s["faq"])
     side_links = "".join(f'<li><a href="/{o["slug"]}">{html.escape(o["nav"])}</a></li>' for o in others)
     quote_link = f"/?service={qslug}#contact" if qslug else "/#contact"
@@ -840,7 +1005,8 @@ def guide_page(g):
         faq_ld(g["faq"]),
     ]
     faq = "".join(f'      <details class="rv"><summary>{html.escape(q)}</summary><p>{html.escape(a)}</p></details>\n' for q, a in g["faq"])
-    rel = "".join(f'<li><a href="/{r}">{html.escape(ALL_BY_SLUG[r]["nav"])}</a></li>' for r in g["related"])
+    lookup = ALL_BY_SLUG | {x["slug"]: x for x in GUIDES}
+    rel = "".join(f'<li><a href="/{r}">{html.escape(lookup[r]["nav"])}</a></li>' for r in g["related"])
     return head(g["title"], g["desc"], path, img, ld) + header() + f"""
 <main id="main">
 <div class="p-hero">
