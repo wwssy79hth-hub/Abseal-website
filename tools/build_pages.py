@@ -89,7 +89,7 @@ SERVICES = [
 <ul class="ticks">
   <li>Windows, glazing seals and gaskets</li>
   <li><a href="/curtain-wall-leak-repairs">Curtain wall</a> joints and facade panels</li>
-  <li>Skylights, atriums and glazed roofs</li>
+  <li>Skylights, <a href="/atrium-leak-repairs">atriums and glazed roofs</a></li>
   <li>Roof penetrations, flashings and box gutters</li>
   <li>Balconies, planter boxes and membranes</li>
   <li>Expansion and movement joints</li>
@@ -97,6 +97,7 @@ SERVICES = [
 <p>Because so many leaks start at the glazing, our <a href="/glass-replacement">glass replacement</a> experience is a big part of finding the true source — and of making sure the fix lasts.</p>
 <h2>Specific leak problems</h2>
 <p>More on the leaks we fix most often: <a href="/window-leak-repairs">window leaks</a>, <a href="/curtain-wall-leak-repairs">curtain wall leaks</a>, <a href="/roof-leak-repairs">roof leaks</a>, <a href="/gutter-leak-repairs">box gutter leaks</a>, <a href="/skylight-leak-repairs">skylight and atrium leaks</a> and <a href="/balcony-leak-repairs">balcony leaks</a>. Or read our guide, <a href="/guides/why-is-my-window-leaking">why is my window leaking?</a></p>
+<p>Need findings in writing first? See <a href="/water-ingress-investigation">water ingress investigations</a>.</p>
 """,
   gallery=[("job-03", "Melbourne Central tower atrium: night works"), ("job-10", "CBD facade repairs"), ("g-sew", "South East Water building")],
   faq=[
@@ -158,12 +159,12 @@ SERVICES = [
 <ul class="ticks">
   <li><b>Anchor upgrades</b> — defunct or non-compliant anchors removed and replaced with new compliant anchors, then tested, tagged and certified.</li>
   <li><b>Roof made watertight</b> — old fixing points patched and sealed as part of the job, because we're leak specialists as well.</li>
-  <li><b>Static lines</b> — new horizontal static line (lifeline) systems installed along roofs, so workers can stay connected while they move.</li>
+  <li><b>Static lines</b> — new horizontal static line (lifeline) systems installed along roofs, so workers can stay connected while they move. More on <a href="/static-line-installation">static line installation</a>.</li>
   <li><b>Documented</b> — every new anchor and static line is recorded in your height safety and compliance register.</li>
 </ul>
 <h2>Standards and reporting</h2>
 <p>Rope access and fall arrest anchors are certified to AS/NZS ISO 22846.2 and the AS/NZS 1891 series. You get clear reporting on what was inspected, what passed, and anything that needs attention — in a form your building manager or facility manager can act on.</p>
-<p>See it in practice: new anchors installed, tested and certified for contractors at <a href="/projects/northland-shopping-centre">Northland Shopping Centre</a>.</p>
+<p>See it in practice: new anchors installed, tested and certified for contractors at <a href="/projects/northland-shopping-centre">Northland Shopping Centre</a>. More on <a href="/anchor-point-installation">anchor point installation</a>.</p>
 <p>Building or facility manager? Read our guides: <a href="/guides/roof-anchor-inspection">how often do roof anchors need inspecting?</a> and <a href="/guides/roof-anchor-certification-cost">how much does roof anchor certification cost?</a></p>
 """,
   gallery=[("hs-staticline-install", "New static line install: fitting the end anchor"),
@@ -295,7 +296,7 @@ TOPICS = [
   <li><b>Cracked glass</b> — <a href="/glass-replacement">glass replacement</a> where a unit has failed.</li>
 </ul>
 <h2>Safe access, documented</h2>
-<p>See it in practice: our <a href="/projects/gilson-college">Gilson College glass atrium</a> and <a href="/projects/northland-shopping-centre">Northland Shopping Centre glass dome</a> case studies.</p>
+<p>See it in practice: our <a href="/projects/gilson-college">Gilson College glass atrium</a> and <a href="/projects/northland-shopping-centre">Northland Shopping Centre glass dome</a> case studies, or our page on <a href="/atrium-leak-repairs">glass atrium and glass roof leaks</a>.</p>
 <p>Where a skylight needs anchors for safe access, we can install, test and certify them — see <a href="/height-safety">height safety &amp; anchor certification</a>. Every job comes with a SWMS and clear reporting.</p>
 """,
   gallery=[("chad-barrel", "Chadstone: barrel-vault skylight leak repairs", "50% 42%", "Abseal technician resealing a curved barrel-vault skylight at Chadstone Shopping Centre"),
@@ -479,6 +480,167 @@ TOPICS = [
    ("Can you redo caulking that failed a defects inspection?", "Yes. We cut out defective caulking, prepare the joint properly and reseal it to a clean, consistent finish."),
    ("Do you use paintable sealant?", "Where the joint will be painted, yes. We choose the product to suit the joint, the finish and the conditions, including sanitary sealants for wet areas."),
    ("Do you do fire-rated sealing inside buildings?", "Yes. We apply fire-rated sealants to joints and penetrations as part of our sealant work."),
+   ("Where do you work?", AREA_SENTENCE),
+  ]),
+ dict(slug="atrium-leak-repairs", parent="leak-detection", nav="Glass atrium & glass roof leaks",
+  title="Glass Atrium & Glass Roof Leak Repairs Melbourne | Abseal",
+  desc="Leaking glass atriums, glass domes, sloped glazing and glass canopies on Melbourne schools, shopping centres and commercial buildings. Found, recaulked and waterproofed by rope access, without scaffold.",
+  eyebrow="Glass atrium leaks · Melbourne & Victoria",
+  h1="Glass atrium &amp; glass roof <em>leak</em> repairs",
+  lead="Glass atriums, domes and sloped glass roofs take more sun and more water than any other part of a building, and they're hard to reach. We find why they leak and fix them on ropes, without scaffold over the glass.",
+  img=("gilson-ropes", "Abseal rope access technician working across a sloped glass atrium", "50% 35%"),
+  body="""
+<h2>Why glass atriums and glass roofs leak</h2>
+<ul class="ticks">
+  <li><b>Sealant breakdown</b>: years of direct sun crack and debond the sealant along glazing bars and joints.</li>
+  <li><b>Glazing seals and gaskets</b>: shrunk or perished seals let water run under the glass.</li>
+  <li><b>Junctions</b>: where the glass meets the roof, walls, box gutters and flashings.</li>
+  <li><b>Gutters and drainage</b>: blocked or failed gutters along the base of the glazing push water back inside.</li>
+  <li><b>Missing or damaged parts</b>: caps, covers or panels removed or damaged during earlier work.</li>
+</ul>
+<h2>Investigate first, then fix</h2>
+<p>Water landing in a foyer or food court is rarely right under the spot it gets in. We inspect from inside and, on ropes, from the outside of the glass, and confirm the source before we quote. Sometimes the answer isn't sealant at all. At Northland Shopping Centre the leak was a missing section at the top of the dome.</p>
+<h2>How we repair them</h2>
+<ul class="ticks">
+  <li><b>Rope access over the glass</b>: we rig from the roof and work across the glazing, so there's no scaffold or EWP to set up over a busy space.</li>
+  <li><b>Cut out and recaulk</b>: failed sealant removed, joints prepared, and resealed with a UV-stable glazing silicone.</li>
+  <li><b>Waterproofing</b>: UV-stable liquid membranes where a cover or junction needs it.</li>
+  <li><b>Gutters and flashings</b>: box gutters and flashings beside the glazing repaired or replaced.</li>
+  <li><b>Glass replacement</b>: cracked or failed panels replaced with our glass replacement partners.</li>
+</ul>
+<h2>Atrium jobs we've done</h2>
+<ul class="ticks">
+  <li><a href="/projects/gilson-college">Gilson College</a>: sloped glass atrium recaulked with Dowsil 795 on ropes. Dry since.</li>
+  <li><a href="/projects/northland-shopping-centre">Northland Shopping Centre</a>: glass dome leak traced to a missing top section, covered and waterproofed. Dry since.</li>
+  <li><a href="/projects/541-st-kilda-rd">The Alfred, 541 St Kilda Rd</a>: entry atrium glazing recaulked and the box gutter over the glass canopy replaced.</li>
+</ul>
+<p>Related: <a href="/skylight-leak-repairs">skylight leak repairs</a>, <a href="/curtain-wall-leak-repairs">curtain wall leak repairs</a> and <a href="/leak-detection">leak detection</a>.</p>
+""",
+  gallery=[("gilson-recaulk", "Recaulking a sloped glass atrium on ropes", "50% 40%", "Abseal technician on ropes recaulking glazing joints on a sloped glass atrium"),
+           ("nland-tech-above", "Working on a glass dome, seen from below", "50% 50%", "View from inside a cinema foyer looking up at an Abseal technician working on the glass dome"),
+           ("chad-barrel", "Chadstone: barrel-vault skylight leak repairs", "50% 42%", "Abseal technician resealing a curved barrel-vault skylight at Chadstone Shopping Centre"),
+           ("nland-cap-done-2", "Glass dome cover waterproofed with UV-stable membrane", "50% 45%", "Finished membrane cover on top of a glass dome at Northland Shopping Centre"),
+           ("job-03", "Melbourne Central tower atrium: night works")],
+  faq=[
+   ("Can you fix a leaking glass atrium without scaffold?", "Yes. We rig ropes from the roof and work across the glass, so there's no scaffold or EWP to build over the space below."),
+   ("What sealant do you use on glass roofs?", "A UV-stable glazing silicone suited to the joint, such as Dowsil 795, which we used on the Gilson College atrium. Sloped glass takes full sun all day, so the product matters."),
+   ("Why does our atrium only leak in heavy rain?", "Heavy or wind-driven rain overwhelms joints and seals that cope in light rain, or backs up gutters at the base of the glazing. We confirm the source before quoting."),
+   ("Do you work on shopping centre domes and skylights?", "Yes. We've repaired glass domes and skylights at Northland and Chadstone shopping centres, among others."),
+   ("Where do you work?", AREA_SENTENCE),
+  ]),
+ dict(slug="water-ingress-investigation", parent="leak-detection", nav="Water ingress investigation",
+  title="Water Ingress Investigation Melbourne — Apartments & Strata | Abseal",
+  desc="Water ingress investigations for Melbourne apartment buildings, owners corporations and commercial properties. We find where water is really getting in, inside and out by rope access, and report it with photos and a repair scope.",
+  eyebrow="Water ingress investigation · Melbourne & Victoria",
+  h1="Water ingress <em>investigation</em>",
+  lead="Water coming into an apartment or office rarely shows up where it gets in. We trace it back to the real entry point, inside and outside the building, and give you a clear answer with photos before anyone spends money on repairs.",
+  img=("job-12", "Abseal technicians on ropes inspecting the facade of a multi-level building", "50% 40%"),
+  body="""
+<h2>When you need an investigation</h2>
+<ul class="ticks">
+  <li>A leak keeps coming back after previous repairs.</li>
+  <li>Water is appearing in one apartment and nobody can agree where it's from.</li>
+  <li>The owners corporation needs to know whether the source is common property or inside a lot.</li>
+  <li>A builder, insurer or strata manager needs findings in writing.</li>
+</ul>
+<h2>How we investigate</h2>
+<ul class="ticks">
+  <li><b>Inside</b>: we look at where the water shows, the staining pattern, and everything it could be travelling from.</li>
+  <li><b>Outside, on ropes</b>: we inspect the facade, windows, slab edges, balconies and roof from the outside, at height, without scaffold.</li>
+  <li><b>Testing</b>: where needed we test to confirm the entry point rather than guess.</li>
+  <li><b>Findings</b>: you get the source, photos, and a clear scope and price to fix it.</li>
+</ul>
+<h2>Common sources we find</h2>
+<ul class="ticks">
+  <li>Failed sealant around windows and glazing</li>
+  <li>Curtain wall weather seals, gaskets and stack joints</li>
+  <li>Slab edges, cladding and facade joints</li>
+  <li>Balconies and planter boxes above</li>
+  <li>Roofs, box gutters, skylights and atriums</li>
+  <li>Missing or damaged building parts, like the open void we found on the <a href="/projects/northland-shopping-centre">Northland glass dome</a></li>
+</ul>
+<h2>Then we fix it</h2>
+<p>Most investigators hand you a report and leave. We're trade-qualified caulkers, waterproofers and glazing specialists, so once the source is confirmed we can rectify it too, and we guarantee our work and workmanship.</p>
+<p>Apartment owner or strata manager? Read <a href="/guides/leaking-apartment-window-who-pays">leaking apartment window: who pays?</a> See also <a href="/leak-detection">leak detection &amp; rectification</a> and <a href="/strata-services">our work for strata managers</a>.</p>
+""",
+  gallery=[("job-10", "CBD facade repairs"), ("nland-void", "Source found: an open void at the top of a glass dome", "50% 50%", "The open void at the apex of a glass dome found during a leak investigation"),
+           ("job-08", "Inner-city facade sealing"), ("svc-leaks", "Working on a glazed dome skylight", "40% 55%")],
+  faq=[
+   ("Who arranges a water ingress investigation in an apartment building?", "Usually the strata manager or owners corporation, when the water may be coming through common property. Owners can also engage us directly for leaks in their own lot."),
+   ("Do you provide a written report?", "Yes. You get the source of the leak, photos and a clear scope and price to fix it, in a form a strata committee or building manager can act on."),
+   ("Can you inspect the outside of a high-rise without scaffold?", "Yes. We inspect the facade, windows and roof by rope access, so there's no scaffold or swing stage to set up."),
+   ("Can you fix the leak as well?", "Yes. We rectify what we find, from resealing and glazing work to waterproofing, and guarantee our work and workmanship."),
+   ("Where do you work?", AREA_SENTENCE),
+  ]),
+ dict(slug="anchor-point-installation", parent="height-safety", nav="Anchor point installation",
+  title="Roof Anchor Point Installation Melbourne — Abseil Anchors | Abseal",
+  desc="Roof and wall anchor point installation across Melbourne and Victoria: abseil anchors positioned for each drop, top-mount roof anchors and eyebolt anchors, load tested, tagged and certified, with the roof left watertight.",
+  eyebrow="Anchor installation · Melbourne & Victoria",
+  h1="Roof anchor point <em>installation</em>",
+  lead="New anchor points for rope access, window cleaning, glazing, painting and maintenance crews, installed where the work needs them, then load tested, tagged and certified.",
+  img=("nland-anchors", "Two new eyebolt anchors with certification tags on a building wall", "50% 40%"),
+  body="""
+<h2>Anchors positioned for the work</h2>
+<p>Anchors are only useful if they're in the right place. We look at the drops and tasks the building needs, whether that's window cleaning, glazing, facade repairs or tinting, and position anchors so crews can rig safely over each one.</p>
+<h2>What we install</h2>
+<ul class="ticks">
+  <li><b>Abseil anchors</b> for rope access drops over the facade.</li>
+  <li><b>Top-mount roof anchors</b>, installed to the manufacturer's instructions.</li>
+  <li><b>Eyebolt anchors</b> into concrete walls and structure.</li>
+  <li><b><a href="/static-line-installation">Static lines</a></b> where workers need to move along a roof while connected.</li>
+</ul>
+<h2>Tested, tagged and certified</h2>
+<ul class="ticks">
+  <li><b>Load testing</b>: anchors that require it are pull tested on site with a hydraulic anchor tester and digital gauge.</li>
+  <li><b>Tagging</b>: each anchor carries a tag with its ID, rating, suitable uses and certification date.</li>
+  <li><b>Records</b>: everything is logged in your height safety and compliance register.</li>
+</ul>
+<h2>Roof left watertight</h2>
+<p>Every fixing through a roof is a potential leak. As leak specialists, we seal every penetration properly, and when old anchors come out we patch and seal where they were.</p>
+<p>See it in practice: new anchors installed, tested and certified for the tinting contractors at <a href="/projects/northland-shopping-centre">Northland Shopping Centre</a>. More on <a href="/height-safety">height safety &amp; anchor certification</a>, or read <a href="/guides/roof-anchor-certification-cost">how much does roof anchor certification cost?</a></p>
+""",
+  gallery=[("nland-pull-test", "Pull testing a new anchor", "50% 45%", "Hydraulic anchor tester with digital gauge pull testing a new anchor"),
+           ("hs-anchor-new", "New compliant roof anchor on a multi-level building"),
+           ("hs-anchor-upgrade", "Defunct anchor removed and sealed, new compliant anchor installed"),
+           ("anchor-roof", "Top-mount roof anchor"), ("anchor-cap29", "Anchor certification tag", "45% 42%")],
+  faq=[
+   ("Do you install anchors for other contractors to use?", "Yes. At Northland Shopping Centre we installed and certified new anchors so tinting contractors could work on the food court glazing."),
+   ("Are new anchors tested?", "Anchors that require it are pull tested on site with a hydraulic tester and digital gauge, then tagged and certified."),
+   ("Will installing anchors cause roof leaks?", "Not when it's done properly. We seal every penetration, and patch and seal where old anchors are removed."),
+   ("How often do anchors need recertifying after installation?", "At least every 12 months. We can handle the ongoing recertification and keep your register up to date."),
+   ("Where do you work?", AREA_SENTENCE),
+  ]),
+ dict(slug="static-line-installation", parent="height-safety", nav="Static line installation",
+  title="Static Line Installation Melbourne — Roof Lifeline Systems | Abseal",
+  desc="Horizontal static line (roof lifeline) installation across Melbourne and Victoria: end and intermediate anchors fitted, the line installed and certified, and annual inspections logged in your register.",
+  eyebrow="Static lines · Melbourne & Victoria",
+  h1="Static line <em>installation</em>",
+  lead="A static line lets workers stay connected while they move along a roof, to plant, gutters, skylights and edges. We install, certify and inspect static line systems on commercial and residential buildings.",
+  img=("hs-staticline-roof", "Completed horizontal static line running across a metal roof", "50% 50%"),
+  body="""
+<h2>What a static line does</h2>
+<p>A horizontal static line, or roof lifeline, is a cable fixed along a roof between anchors. Workers clip on and can travel the length of the line without unclipping, which makes it the practical choice for long runs to plant, gutters, skylights and roof edges where single anchors would mean constant re-clipping.</p>
+<h2>How we install them</h2>
+<ul class="ticks">
+  <li><b>Layout</b>: we work out where people actually need to go on the roof and run the line to suit.</li>
+  <li><b>End and intermediate anchors</b>: fitted to the roof structure, with every penetration sealed watertight.</li>
+  <li><b>The line</b>: installed and tensioned between the anchors.</li>
+  <li><b>Certified and documented</b>: the system is certified, signed and recorded in your height safety register.</li>
+</ul>
+<h2>Inspection and recertification</h2>
+<p>Static lines, like anchors, need inspecting and recertifying at least every 12 months. We can take care of that ongoing, along with the rest of your height safety equipment.</p>
+<h2>Leak-proof installation</h2>
+<p>A static line puts several fixings through your roof. Because we're leak specialists as well as height safety installers, every one of those is sealed to stay watertight.</p>
+<p>Related: <a href="/anchor-point-installation">roof anchor point installation</a>, <a href="/height-safety">height safety &amp; anchor certification</a> and <a href="/guides/roof-anchor-inspection">how often roof anchors need inspecting</a>.</p>
+""",
+  gallery=[("hs-staticline-install", "New static line install: fitting the end anchor"),
+           ("hs-staticline-anchor", "New static line install: intermediate anchor"),
+           ("hs-staticline-roof", "Completed line across the roof")],
+  faq=[
+   ("What's the difference between a static line and an anchor point?", "An anchor point is a single fixing you clip to. A static line is a cable between anchors that lets you move along the roof while staying connected."),
+   ("How often do static lines need inspecting?", "At least every 12 months, along with your other height safety equipment."),
+   ("Will a static line make our roof leak?", "Not when it's installed properly. We seal every fixing through the roof so it stays watertight."),
+   ("Do you certify static lines?", "Yes. We certify the system after installation and record it in your height safety register."),
    ("Where do you work?", AREA_SENTENCE),
   ]),
  dict(slug="strata-services", parent=None, nav="For strata managers",
