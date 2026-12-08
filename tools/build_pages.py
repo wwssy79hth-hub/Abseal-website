@@ -680,7 +680,6 @@ TOPICS = [
 """,
   gallery=[("ra-cbd-curtain-wall", "Caulking at the top of a CBD glass tower", "50% 35%", "Abseal technician on ropes caulking the head of a glass curtain wall high above the Melbourne CBD"),
            ("ra-parapet-caulk", "Resealing window heads on a high-rise", "45% 30%", "Abseal technician on ropes caulking along a high-rise window head with backing rod on his harness"),
-           ("ra-precast-window", "Sealing window reveals in a precast facade", "50% 50%", "Looking down at an Abseal technician on ropes caulking window reveals in a precast concrete facade"),
            ("job-08", "Inner-city facade sealing"), ("job-12", "Curtain wall works")],
   faq=[
    ("How often does window caulking need replacing?", "It depends on the product, exposure and movement. Sun-facing elevations fail first. When sealant is cracked, shrunk or pulling away, it's time."),
@@ -751,7 +750,7 @@ TOPICS = [
 <p>More on <a href="/expansion-joint-sealing">expansion joint sealing</a> and our <a href="/caulking">caulking &amp; sealant work</a>.</p>
 """,
   gallery=[("ra-acu", "ACU: precast facade", "50% 45%", "Abseal technician abseiling the precast facade of an Australian Catholic University building"),
-           ("ra-precast-window", "Window reveals in a precast facade", "50% 50%", "Looking down at an Abseal technician on ropes caulking window reveals in a precast concrete facade"),
+           ("ra-precast-window", "Sealing precast panel joints on ropes", "50% 50%", "Looking down at an Abseal technician on ropes sealing the joints between precast concrete panels"),
            ("job-10", "CBD precast facade"), ("g-colour-block", "Kubix Apartments: composite panel install & caulking")],
   faq=[
    ("How long does tilt panel caulking last?", "It depends on the product and exposure, but failed joints usually show cracking, shrinkage or loss of adhesion. When they do, they need cutting out and resealing."),
