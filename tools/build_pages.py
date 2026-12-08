@@ -237,7 +237,10 @@ SERVICES = [
 <p>Our technicians are qualified tradesmen first — trained in caulking and waterproofing before they're certified on the ropes. So you get finished work, not just access: <a href="/glass-replacement">glass replacement</a>, <a href="/leak-detection">leak rectification</a>, <a href="/caulking">caulking</a>, <a href="/waterproofing">waterproofing</a>, facade and render repairs, and general building maintenance at height.</p>
 <p>More on what we do on ropes: <a href="/abseiling-building-maintenance">abseiling &amp; building maintenance</a> and <a href="/facade-repairs">facade repairs</a>.</p>
 """,
-  gallery=[("hero-swinburne", "Swinburne University facade"), ("g-latrobe", "La Trobe University"), ("g-shaft", "Stripping formwork and clearing a riser shaft")],
+  gallery=[("hero-swinburne", "Swinburne University facade"), ("ra-glass-twins", "Two technicians sealing a glass facade", "50% 45%", "Two Abseal technicians on ropes caulking a glass facade, reflected in the glass"),
+           ("ra-acu", "ACU", "50% 45%", "Abseal technician abseiling the facade of an Australian Catholic University building"),
+           ("ra-curved-roof", "Working on a curved metal roof", "60% 50%", "Abseal technician on ropes on a curved metal roof with the Melbourne skyline behind"),
+           ("g-latrobe", "La Trobe University"), ("g-shaft", "Stripping formwork and clearing a riser shaft")],
   faq=[
    ("Is rope access safe?", "Yes. Industrial rope access is a highly regulated method with an excellent safety record. Our team is IRATA-certified, and we prepare a SWMS for every job."),
    ("Is rope access cheaper than scaffold?", "On many multi-level jobs it is, because there's no scaffold to hire, erect and dismantle. For some jobs an EWP or scaffold is the better choice — we'll tell you honestly."),
@@ -440,7 +443,9 @@ TOPICS = [
 <p>You get clear findings with photos, a written scope and an obligation-free price, and we guarantee our work and workmanship. Related: <a href="/window-leak-repairs">window leak repairs</a> and <a href="/leak-detection">leak detection</a>.</p>
 """,
   gallery=[("svc-glazing", "Sealing a glazed curtain wall above a CBD intersection", "35% 60%", "Two helmeted Abseal technicians sealing a glazed curtain wall high above a busy intersection"),
-           ("g-triangles", "NAB building, Docklands"), ("job-10", "CBD facade repairs")],
+           ("ra-cbd-curtain-wall", "Caulking the head of a CBD curtain wall", "50% 35%", "Abseal technician on ropes caulking the head of a glass curtain wall high above the Melbourne CBD"),
+           ("ra-glass-twins", "Two technicians sealing a glass facade", "50% 45%", "Two Abseal technicians on ropes caulking a glass facade, reflected in the glass"),
+           ("g-triangles", "NAB building, Docklands")],
   faq=[
    ("Can a leaking curtain wall be fixed without scaffold?", "Usually, yes. Our rope access teams work directly on the facade from roof anchors, so there's no scaffold or swing stage to set up for most curtain wall repairs."),
    ("Why does our curtain wall only leak in storms?", "Wind-driven rain pushes water past seals and gaskets that stay dry in normal rain, and can overwhelm the drainage inside the frame. It usually points to a specific failed seal, gasket or stack joint on the exposed side."),
@@ -602,7 +607,8 @@ TOPICS = [
 <p>Every fixing through a roof is a potential leak. As leak specialists, we seal every penetration properly, and when old anchors come out we patch and seal where they were.</p>
 <p>See it in practice: new anchors installed, tested and certified for the tinting contractors at <a href="/projects/northland-shopping-centre">Northland Shopping Centre</a>. More on <a href="/height-safety">height safety &amp; anchor certification</a>, or read <a href="/guides/roof-anchor-certification-cost">how much does roof anchor certification cost?</a></p>
 """,
-  gallery=[("nland-pull-test", "Pull testing a new anchor", "50% 45%", "Hydraulic anchor tester with digital gauge pull testing a new anchor"),
+  gallery=[("ra-soffit-rig", "Rigging from soffit anchors", "50% 40%", "Abseal technician rigging ropes to eyebolt anchors in a building soffit"),
+           ("nland-pull-test", "Pull testing a new anchor", "50% 45%", "Hydraulic anchor tester with digital gauge pull testing a new anchor"),
            ("hs-anchor-new", "New compliant roof anchor on a multi-level building"),
            ("hs-anchor-upgrade", "Defunct anchor removed and sealed, new compliant anchor installed"),
            ("anchor-roof", "Top-mount roof anchor"), ("anchor-cap29", "Anchor certification tag", "45% 42%")],
@@ -652,7 +658,7 @@ TOPICS = [
   eyebrow="Window caulking · Melbourne & Victoria",
   h1="High-rise window <em>caulking</em> &amp; resealing",
   lead="The sealant around a window is its first line of defence, and on a high-rise it takes full sun, wind and movement every day. We cut out failed window caulking and reseal it properly, from ropes, on any floor.",
-  img=("svc-caulking", "Abseal technician on ropes sealing joints on a dark high-rise facade above a Melbourne street", "45% 50%"),
+  img=("ra-glass-twins", "Two Abseal technicians on ropes caulking a glass facade high above a car park, reflected in the glass", "50% 45%"),
   body="""
 <h2>Signs your window caulking has failed</h2>
 <ul class="ticks">
@@ -672,7 +678,10 @@ TOPICS = [
 <p>Resealing windows from ropes means no scaffold, no swing stage and no blocked footpaths. We can reseal one leaking window or every window on an elevation, and residents carry on as normal.</p>
 <p>Not sure the caulking is the problem? Leaks also come through glazing seals, sills and joints above the window. See <a href="/window-leak-repairs">window leak repairs</a>, or our guide <a href="/guides/why-is-my-window-leaking">why is my window leaking?</a> More on our <a href="/caulking">caulking &amp; sealant work</a>.</p>
 """,
-  gallery=[("job-08", "Inner-city facade sealing"), ("job-12", "Curtain wall works"), ("g-triangles", "NAB building, Docklands"), ("job-02", "Hampton Quarter")],
+  gallery=[("ra-cbd-curtain-wall", "Caulking at the top of a CBD glass tower", "50% 35%", "Abseal technician on ropes caulking the head of a glass curtain wall high above the Melbourne CBD"),
+           ("ra-parapet-caulk", "Resealing window heads on a high-rise", "45% 30%", "Abseal technician on ropes caulking along a high-rise window head with backing rod on his harness"),
+           ("ra-precast-window", "Sealing window reveals in a precast facade", "50% 50%", "Looking down at an Abseal technician on ropes caulking window reveals in a precast concrete facade"),
+           ("job-08", "Inner-city facade sealing"), ("job-12", "Curtain wall works")],
   faq=[
    ("How often does window caulking need replacing?", "It depends on the product, exposure and movement. Sun-facing elevations fail first. When sealant is cracked, shrunk or pulling away, it's time."),
    ("Can you reseal just one window?", "Yes. We can reseal a single leaking window or a whole elevation by rope access."),
@@ -686,7 +695,7 @@ TOPICS = [
   eyebrow="Expansion joints · Melbourne & Victoria",
   h1="Expansion &amp; movement joint <em>sealing</em>",
   lead="Expansion joints are there to let a building move. When the sealant in them fails, they let water in instead. We cut out failed joints and reseal them so they can do their job, on facades, slabs and at height.",
-  img=("job-08", "Abseal technician on ropes sealing joints between inner-city apartment towers", "45% 40%"),
+  img=("ra-facade-joint-park", "Abseal technician on ropes sealing a facade joint high above a park and road", "45% 45%"),
   body="""
 <h2>Joints we seal</h2>
 <ul class="ticks">
@@ -706,7 +715,9 @@ TOPICS = [
 </ul>
 <p>Choosing the wrong sealant for a movement joint is one of the most common causes of repeat leaks we're called to fix. More on our <a href="/caulking">caulking &amp; sealant work</a> and <a href="/leak-detection">leak detection</a>.</p>
 """,
-  gallery=[("job-10", "CBD facade repairs"), ("g-walkways", "Walkway & facade works"), ("job-08", "Inner-city facade sealing")],
+  gallery=[("ra-parapet-caulk", "Sealing joints at a high-rise parapet", "45% 30%", "Abseal technician on ropes sealing joints along a high-rise parapet"),
+           ("ra-tilt-panel-joints", "Panel joints resealed on ropes", "45% 40%", "Abseal technician on ropes sealing vertical and horizontal panel joints on a large concrete wall"),
+           ("job-10", "CBD facade repairs"), ("job-08", "Inner-city facade sealing")],
   faq=[
    ("What sealant goes in an expansion joint?", "It depends on the movement and exposure. High-movement facade joints usually need a low-modulus sealant, floors need a trafficable product, and exposed joints need UV stability."),
    ("Can you reseal expansion joints on a high-rise facade?", "Yes. We cut out and reseal facade joints by rope access, without scaffold."),
@@ -719,7 +730,7 @@ TOPICS = [
   eyebrow="Panel caulking · Melbourne & Victoria",
   h1="Precast &amp; tilt panel <em>caulking</em>",
   lead="The joints between precast and tilt-up panels move with every change in temperature. When the sealant gives up, water, wind and dust come straight through. We cut out failed panel joints and reseal them to last.",
-  img=("job-10", "Abseal technician on ropes working on a textured precast facade high above the Melbourne CBD", "62% 45%"),
+  img=("ra-tilt-panel-joints", "Abseal technician on ropes caulking tilt-up panel joints on a large concrete wall, with backing rod on his harness", "45% 35%"),
   body="""
 <h2>Panel joints we reseal</h2>
 <ul class="ticks">
@@ -739,7 +750,9 @@ TOPICS = [
 <p>On single-storey warehouses we work from the ground or a lift. On multi-storey precast buildings we work by rope access, so there's no scaffold to hire.</p>
 <p>More on <a href="/expansion-joint-sealing">expansion joint sealing</a> and our <a href="/caulking">caulking &amp; sealant work</a>.</p>
 """,
-  gallery=[("job-10", "CBD precast facade"), ("g-colour-block", "Kubix Apartments: composite panel install & caulking"), ("job-08", "Inner-city facade sealing")],
+  gallery=[("ra-acu", "ACU: precast facade", "50% 45%", "Abseal technician abseiling the precast facade of an Australian Catholic University building"),
+           ("ra-precast-window", "Window reveals in a precast facade", "50% 50%", "Looking down at an Abseal technician on ropes caulking window reveals in a precast concrete facade"),
+           ("job-10", "CBD precast facade"), ("g-colour-block", "Kubix Apartments: composite panel install & caulking")],
   faq=[
    ("How long does tilt panel caulking last?", "It depends on the product and exposure, but failed joints usually show cracking, shrinkage or loss of adhesion. When they do, they need cutting out and resealing."),
    ("Do you reseal windows in tilt panels?", "Yes. We cut out and reseal silicone around window frames set into tilt and precast panels."),
@@ -774,8 +787,12 @@ TOPICS = [
 <p>Our technicians are trained in caulking and waterproofing before they're trained on ropes, and our rope access work is carried out to IRATA standards. Since 2010 we've worked on buildings including Swinburne University, AAMI Park, La Trobe University, the NAB building in Docklands and Northland Shopping Centre.</p>
 <p>More on <a href="/rope-access">rope access</a>, or see our <a href="/strata-services">work for strata managers</a>.</p>
 """,
-  gallery=[("g-latrobe", "La Trobe University"), ("g-triangles", "NAB building, Docklands"), ("pace-downpipe", "New downpipe installed on ropes", "35% 45%", "Abseal technician on ropes installing a new downpipe on an apartment facade"),
-           ("job-04", "Broken glass make-safe: safety film applied to hold the glass together"), ("g-shaft", "Stripping formwork and clearing a riser shaft")],
+  gallery=[("ra-acu", "ACU", "50% 45%", "Abseal technician abseiling the facade of an Australian Catholic University building"),
+           ("ra-latrobe-2", "La Trobe University", "50% 45%", "Abseal technician on ropes on the colourful hexagonal facade of a La Trobe University building"),
+           ("ra-black-tower", "Descending a high-rise apartment tower", "55% 45%", "Abseal technician descending on ropes down a dark high-rise apartment tower"),
+           ("ra-atrium-construction", "Rope access in a building atrium during construction", "50% 30%", "Abseal technician on ropes in a multi-level atrium alongside other trades on a construction site"),
+           ("pace-downpipe", "New downpipe installed on ropes", "35% 45%", "Abseal technician on ropes installing a new downpipe on an apartment facade"),
+           ("g-triangles", "NAB building, Docklands")],
   faq=[
    ("Is abseiling cheaper than scaffold?", "On multi-level buildings it usually is, because there's no scaffold hire, no long set-up and fewer permits. We'll tell you if scaffold suits a job better."),
    ("Are your abseilers qualified tradespeople?", "Yes. Our technicians are trained in caulking and waterproofing before rope access, so the person on the rope can do the repair."),
@@ -804,7 +821,8 @@ TOPICS = [
 <h2>For strata and building managers</h2>
 <p>You get photos and a clear scope before we start and after we finish, and we guarantee our work and workmanship. See <a href="/strata-services">our work for strata managers</a>, <a href="/expansion-joint-sealing">expansion joint sealing</a> and <a href="/abseiling-building-maintenance">abseiling &amp; building maintenance</a>.</p>
 """,
-  gallery=[("g-colour-block", "Kubix Apartments: composite panel install & caulking"), ("job-04", "Broken glass make-safe: safety film applied to hold the glass together"),
+  gallery=[("ra-site-fixing", "Fixing at height on a building site", "50% 40%", "Abseal technician on ropes fixing into the edge of a building under construction"),
+           ("g-colour-block", "Kubix Apartments: composite panel install & caulking"), ("job-04", "Broken glass make-safe: safety film applied to hold the glass together"),
            ("svc-waterproofing", "Membrane and flashing tape around an opening", "40% 14%"), ("g-walkways", "Walkway & facade works"), ("job-10", "CBD facade repairs")],
   faq=[
    ("Can facade repairs be done without scaffold?", "Most can. We carry out render repairs, sealing, panel and glass work from ropes."),
