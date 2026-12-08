@@ -97,7 +97,7 @@ SERVICES = [
 <p>Because so many leaks start at the glazing, our <a href="/glass-replacement">glass replacement</a> experience is a big part of finding the true source — and of making sure the fix lasts.</p>
 <h2>Specific leak problems</h2>
 <p>More on the leaks we fix most often: <a href="/window-leak-repairs">window leaks</a>, <a href="/curtain-wall-leak-repairs">curtain wall leaks</a>, <a href="/roof-leak-repairs">roof leaks</a>, <a href="/gutter-leak-repairs">box gutter leaks</a>, <a href="/skylight-leak-repairs">skylight and atrium leaks</a> and <a href="/balcony-leak-repairs">balcony leaks</a>. Or read our guide, <a href="/guides/why-is-my-window-leaking">why is my window leaking?</a></p>
-<p>Need findings in writing first? See <a href="/water-ingress-investigation">water ingress investigations</a>.</p>
+<p>Need findings in writing first? See <a href="/water-ingress-investigation">water ingress investigations</a>. Managing a retail centre? See <a href="/shopping-centre-leak-repairs">shopping centre leak repairs</a>.</p>
 """,
   gallery=[("job-03", "Melbourne Central tower atrium: night works"), ("job-10", "CBD facade repairs"), ("g-sew", "South East Water building")],
   faq=[
@@ -129,6 +129,7 @@ SERVICES = [
 <h2>It's not just how you seal — it's what you seal with</h2>
 <p>A joint is only as good as the product in it and the preparation behind it. We remove failed sealant, prepare the joint properly and select a sealant that's compatible with the substrates, suits the movement in the joint and has the bond strength the job needs. Where sealant is doing structural work, that's non-negotiable.</p>
 <p>Builder or fit-out contractor? See <a href="/internal-caulking">internal &amp; finishing caulking</a>.</p>
+<p>More on specific caulking work: <a href="/high-rise-window-caulking">high-rise window caulking</a>, <a href="/expansion-joint-sealing">expansion joint sealing</a> and <a href="/precast-panel-caulking">precast &amp; tilt panel caulking</a>.</p>
 """,
   gallery=[("g-stairs", "Internal caulking, Cbus head office CBD"), ("g-colour-block", "Kubix Apartments: composite panel install & caulking"), ("job-08", "Inner-city facade sealing")],
   faq=[
@@ -205,6 +206,7 @@ SERVICES = [
 <h2>Waterproofing backed by leak detection</h2>
 <p>When waterproofing is part of a leak problem, we don't guess. Our <a href="/leak-detection">leak detection</a> work confirms where water is actually getting in, so the waterproofing goes where it's needed and the problem is fixed for good.</p>
 <p>Related: <a href="/balcony-leak-repairs">balcony leak repairs</a>, <a href="/gutter-leak-repairs">box gutter leak repairs</a> and <a href="/roof-leak-repairs">roof leak repairs</a>.</p>
+<p>Flat roof or podium? See <a href="/torch-on-membrane-waterproofing">torch-on membrane waterproofing</a>, installed by our own crew.</p>
 """,
   gallery=[("job-05", "AAMI Park roof works"), ("g-walkways", "Walkway & facade works"), ("job-07", "AAMI Park canopy")],
   faq=[
@@ -233,6 +235,7 @@ SERVICES = [
 </ul>
 <h2>Trade skill on the ropes</h2>
 <p>Our technicians are qualified tradesmen first — trained in caulking and waterproofing before they're certified on the ropes. So you get finished work, not just access: <a href="/glass-replacement">glass replacement</a>, <a href="/leak-detection">leak rectification</a>, <a href="/caulking">caulking</a>, <a href="/waterproofing">waterproofing</a>, facade and render repairs, and general building maintenance at height.</p>
+<p>More on what we do on ropes: <a href="/abseiling-building-maintenance">abseiling &amp; building maintenance</a> and <a href="/facade-repairs">facade repairs</a>.</p>
 """,
   gallery=[("hero-swinburne", "Swinburne University facade"), ("g-latrobe", "La Trobe University"), ("g-shaft", "Stripping formwork and clearing a riser shaft")],
   faq=[
@@ -643,6 +646,244 @@ TOPICS = [
    ("Do you certify static lines?", "Yes. We certify the system after installation and record it in your height safety register."),
    ("Where do you work?", AREA_SENTENCE),
   ]),
+ dict(slug="high-rise-window-caulking", parent="caulking", nav="High-rise window caulking",
+  title="High-Rise Window Caulking & Resealing Melbourne | Rope Access | Abseal",
+  desc="Window caulking and resealing on Melbourne apartment towers and commercial buildings, done by rope access. Failed perimeter sealant cut out and replaced with the right UV-stable product, no scaffold needed.",
+  eyebrow="Window caulking · Melbourne & Victoria",
+  h1="High-rise window <em>caulking</em> &amp; resealing",
+  lead="The sealant around a window is its first line of defence, and on a high-rise it takes full sun, wind and movement every day. We cut out failed window caulking and reseal it properly, from ropes, on any floor.",
+  img=("svc-caulking", "Abseal technician on ropes sealing joints on a dark high-rise facade above a Melbourne street", "45% 50%"),
+  body="""
+<h2>Signs your window caulking has failed</h2>
+<ul class="ticks">
+  <li>Sealant that's cracked, shrunk, chalky or pulling away from the frame.</li>
+  <li>Water stains under windows, swollen sills or mould at the frame.</li>
+  <li>Leaks in wind-driven rain from one side of the building.</li>
+  <li>Old resealing jobs where new sealant was just run over the top of the old.</li>
+</ul>
+<h2>How we reseal windows properly</h2>
+<ul class="ticks">
+  <li><b>Cut out completely</b>: the old sealant comes out. Sealing over failed caulking doesn't bond and doesn't last.</li>
+  <li><b>Prepare the joint</b>: cleaned, dried and primed where the product needs it, with backing rod at the right depth.</li>
+  <li><b>The right product</b>: UV-stable and suited to the frame, the wall and the movement in the joint.</li>
+  <li><b>A neat finish</b>: tooled cleanly, because it's on the face of your building.</li>
+</ul>
+<h2>Why rope access</h2>
+<p>Resealing windows from ropes means no scaffold, no swing stage and no blocked footpaths. We can reseal one leaking window or every window on an elevation, and residents carry on as normal.</p>
+<p>Not sure the caulking is the problem? Leaks also come through glazing seals, sills and joints above the window. See <a href="/window-leak-repairs">window leak repairs</a>, or our guide <a href="/guides/why-is-my-window-leaking">why is my window leaking?</a> More on our <a href="/caulking">caulking &amp; sealant work</a>.</p>
+""",
+  gallery=[("job-08", "Inner-city facade sealing"), ("job-12", "Curtain wall works"), ("g-triangles", "NAB building, Docklands"), ("job-02", "Hampton Quarter")],
+  faq=[
+   ("How often does window caulking need replacing?", "It depends on the product, exposure and movement. Sun-facing elevations fail first. When sealant is cracked, shrunk or pulling away, it's time."),
+   ("Can you reseal just one window?", "Yes. We can reseal a single leaking window or a whole elevation by rope access."),
+   ("Do you seal over the old caulking?", "No. Failed sealant is cut out and the joint prepared before resealing. Sealing over the top doesn't bond and doesn't last."),
+   ("Do residents need to be home?", "Usually not for external resealing. If we need to check inside for the source of a leak, we'll arrange access with the strata manager."),
+   ("Where do you work?", AREA_SENTENCE),
+  ]),
+ dict(slug="expansion-joint-sealing", parent="caulking", nav="Expansion joint sealing",
+  title="Expansion Joint Sealing Melbourne — Facade, Slab & Movement Joints | Abseal",
+  desc="Expansion and movement joint sealing for Melbourne commercial and apartment buildings: facade joints, slab and podium joints and trafficable floor joints, cut out and resealed to take the movement.",
+  eyebrow="Expansion joints · Melbourne & Victoria",
+  h1="Expansion &amp; movement joint <em>sealing</em>",
+  lead="Expansion joints are there to let a building move. When the sealant in them fails, they let water in instead. We cut out failed joints and reseal them so they can do their job, on facades, slabs and at height.",
+  img=("job-08", "Abseal technician on ropes sealing joints between inner-city apartment towers", "45% 40%"),
+  body="""
+<h2>Joints we seal</h2>
+<ul class="ticks">
+  <li><b>Facade expansion joints</b> between panels, sections and different materials, by rope access.</li>
+  <li><b>Slab and podium joints</b> on balconies, walkways and car park decks.</li>
+  <li><b>Trafficable joints</b> in floors that take foot or vehicle traffic.</li>
+  <li><b>Interfaces</b> where walls meet slabs, roofs, windows and cladding.</li>
+</ul>
+<h2>Why expansion joints fail</h2>
+<p>Most failures come down to the wrong product or the wrong joint design: sealant that's too stiff for the movement, too thin or too deep, bonded to three sides instead of two, or simply aged out by UV. Water then gets behind the joint and into the building.</p>
+<h2>How we reseal them</h2>
+<ul class="ticks">
+  <li><b>Remove</b> the failed sealant and old backing completely.</li>
+  <li><b>Prepare</b> the joint faces so the new sealant can bond.</li>
+  <li><b>Size it right</b>: closed-cell backing rod at the correct depth so the sealant bonds to two sides only.</li>
+  <li><b>Choose the product</b>: low-modulus sealant for high-movement joints, trafficable products for floors, UV-stable for exposed facades.</li>
+</ul>
+<p>Choosing the wrong sealant for a movement joint is one of the most common causes of repeat leaks we're called to fix. More on our <a href="/caulking">caulking &amp; sealant work</a> and <a href="/leak-detection">leak detection</a>.</p>
+""",
+  gallery=[("job-10", "CBD facade repairs"), ("g-walkways", "Walkway & facade works"), ("job-08", "Inner-city facade sealing")],
+  faq=[
+   ("What sealant goes in an expansion joint?", "It depends on the movement and exposure. High-movement facade joints usually need a low-modulus sealant, floors need a trafficable product, and exposed joints need UV stability."),
+   ("Can you reseal expansion joints on a high-rise facade?", "Yes. We cut out and reseal facade joints by rope access, without scaffold."),
+   ("Why does our expansion joint keep leaking after resealing?", "Usually because the joint was resealed with the wrong product or wrong joint size, or sealed over the old sealant. We cut it out and reseal it to suit the movement."),
+   ("Where do you work?", AREA_SENTENCE),
+  ]),
+ dict(slug="precast-panel-caulking", parent="caulking", nav="Precast & tilt panel caulking",
+  title="Precast & Tilt Panel Caulking Melbourne — Cut Out & Reseal | Abseal",
+  desc="Precast and tilt-up panel joint caulking across Melbourne: failed panel and window joints cut out and resealed on factories, warehouses, offices and apartment buildings, by rope access where needed.",
+  eyebrow="Panel caulking · Melbourne & Victoria",
+  h1="Precast &amp; tilt panel <em>caulking</em>",
+  lead="The joints between precast and tilt-up panels move with every change in temperature. When the sealant gives up, water, wind and dust come straight through. We cut out failed panel joints and reseal them to last.",
+  img=("job-10", "Abseal technician on ropes working on a textured precast facade high above the Melbourne CBD", "62% 45%"),
+  body="""
+<h2>Panel joints we reseal</h2>
+<ul class="ticks">
+  <li><b>Vertical and horizontal panel joints</b> on precast and tilt-up walls.</li>
+  <li><b>Window and door frames</b> set into tilt panels, where silicone often fails first.</li>
+  <li><b>Panel-to-roof and panel-to-slab junctions.</b></li>
+  <li><b>Internal joints</b> where the building is conditioned or the finish matters.</li>
+</ul>
+<h2>Cut out and reseal, done properly</h2>
+<ul class="ticks">
+  <li>Old sealant cut out completely, not sealed over.</li>
+  <li>Joint faces cleaned and primed where needed.</li>
+  <li>Backing rod at the right depth for the joint width.</li>
+  <li>A low-modulus, UV-stable sealant suited to the movement the panels take.</li>
+</ul>
+<h2>Any height</h2>
+<p>On single-storey warehouses we work from the ground or a lift. On multi-storey precast buildings we work by rope access, so there's no scaffold to hire.</p>
+<p>More on <a href="/expansion-joint-sealing">expansion joint sealing</a> and our <a href="/caulking">caulking &amp; sealant work</a>.</p>
+""",
+  gallery=[("job-10", "CBD precast facade"), ("g-colour-block", "Kubix Apartments: composite panel install & caulking"), ("job-08", "Inner-city facade sealing")],
+  faq=[
+   ("How long does tilt panel caulking last?", "It depends on the product and exposure, but failed joints usually show cracking, shrinkage or loss of adhesion. When they do, they need cutting out and resealing."),
+   ("Do you reseal windows in tilt panels?", "Yes. We cut out and reseal silicone around window frames set into tilt and precast panels."),
+   ("Can you work on multi-storey precast buildings?", "Yes. We reseal precast joints by rope access, without scaffold."),
+   ("Where do you work?", AREA_SENTENCE),
+  ]),
+ dict(slug="abseiling-building-maintenance", parent="rope-access", nav="Abseiling & building maintenance",
+  title="Abseiling Contractors Melbourne — High-Rise Building Maintenance | Abseal",
+  desc="Abseiling and high-rise building maintenance across Melbourne: caulking, leak repairs, glazing, facade repairs, downpipes, gutters and anchors, by trade-qualified IRATA rope access technicians.",
+  eyebrow="Abseiling · Melbourne & Victoria",
+  h1="Abseiling &amp; high-rise <em>building maintenance</em>",
+  lead="Abseal's technicians are tradespeople first and abseilers second. That means the people on the ropes can actually fix what's wrong with your building, not just reach it.",
+  img=("hero-swinburne", "Abseal rope access technician working on the patterned glass facade of Swinburne University", "50% 40%"),
+  body="""
+<h2>Maintenance we do on ropes</h2>
+<ul class="ticks">
+  <li><a href="/high-rise-window-caulking">Window caulking and resealing</a></li>
+  <li><a href="/leak-detection">Leak detection and repairs</a></li>
+  <li><a href="/glass-replacement">Glass replacement</a> and glass make-safe</li>
+  <li><a href="/facade-repairs">Facade repairs</a> and panel works</li>
+  <li><a href="/gutter-leak-repairs">Box gutters</a>, flashings and downpipes</li>
+  <li><a href="/anchor-point-installation">Anchor installation</a> and certification</li>
+</ul>
+<h2>Why abseiling instead of scaffold</h2>
+<ul class="ticks">
+  <li><b>Faster</b>: we can be rigged and working the same morning.</li>
+  <li><b>Cheaper</b> on multi-level buildings, with no scaffold hire or footpath permits for most jobs.</li>
+  <li><b>Less disruption</b>: residents and tenants aren't living behind scaffold for weeks.</li>
+  <li><b>Reaches anywhere</b>: atriums, domes, shafts, canopies and facades scaffold can't easily get to.</li>
+</ul>
+<h2>Trade-qualified technicians</h2>
+<p>Our technicians are trained in caulking and waterproofing before they're trained on ropes, and our rope access work is carried out to IRATA standards. Since 2010 we've worked on buildings including Swinburne University, AAMI Park, La Trobe University, the NAB building in Docklands and Northland Shopping Centre.</p>
+<p>More on <a href="/rope-access">rope access</a>, or see our <a href="/strata-services">work for strata managers</a>.</p>
+""",
+  gallery=[("g-latrobe", "La Trobe University"), ("g-triangles", "NAB building, Docklands"), ("pace-downpipe", "New downpipe installed on ropes", "35% 45%", "Abseal technician on ropes installing a new downpipe on an apartment facade"),
+           ("job-04", "Broken glass make-safe: safety film applied to hold the glass together"), ("g-shaft", "Stripping formwork and clearing a riser shaft")],
+  faq=[
+   ("Is abseiling cheaper than scaffold?", "On multi-level buildings it usually is, because there's no scaffold hire, no long set-up and fewer permits. We'll tell you if scaffold suits a job better."),
+   ("Are your abseilers qualified tradespeople?", "Yes. Our technicians are trained in caulking and waterproofing before rope access, so the person on the rope can do the repair."),
+   ("Do you do one-off jobs or ongoing maintenance?", "Both. No job too big or too small."),
+   ("Where do you work?", AREA_SENTENCE),
+  ]),
+ dict(slug="facade-repairs", parent="rope-access", nav="Facade repairs",
+  title="Rope Access Facade Repairs Melbourne — Render, Panels & Sealing | Abseal",
+  desc="Facade repairs on Melbourne apartment and commercial buildings by rope access: render repairs, slab edge repairs, panel installation and caulking, glass make-safe and facade waterproofing, without scaffold.",
+  eyebrow="Facade repairs · Melbourne & Victoria",
+  h1="Rope access <em>facade</em> repairs",
+  lead="Cracked render, failed joints, loose panels and broken glass all need fixing at height. We repair facades from ropes, so the job gets done without months of scaffold around the building.",
+  img=("job-02", "Abseal technician on ropes on the facade of a high-rise residential building", "50% 50%"),
+  body="""
+<h2>Facade repairs we carry out</h2>
+<ul class="ticks">
+  <li><b>Render repairs</b>: cracked and drummy render, and slab edge render repairs.</li>
+  <li><b>Facade caulking</b>: panel joints, window perimeters and expansion joints cut out and resealed.</li>
+  <li><b>Panels and cladding</b>: composite panel installation and caulking.</li>
+  <li><b>Glass</b>: broken glass made safe with safety film, and glass replaced with our partners.</li>
+  <li><b>Waterproofing</b>: membranes and flashings around openings, balconies and slab edges.</li>
+  <li><b>Downpipes, gutters and flashings</b> on the face of the building.</li>
+</ul>
+<h2>Repairs that stop the next leak</h2>
+<p>A lot of facade damage starts with water. We look at why the render cracked or the panel moved, not just at the patch, and we seal the building envelope as part of the repair.</p>
+<h2>For strata and building managers</h2>
+<p>You get photos and a clear scope before we start and after we finish, and we guarantee our work and workmanship. See <a href="/strata-services">our work for strata managers</a>, <a href="/expansion-joint-sealing">expansion joint sealing</a> and <a href="/abseiling-building-maintenance">abseiling &amp; building maintenance</a>.</p>
+""",
+  gallery=[("g-colour-block", "Kubix Apartments: composite panel install & caulking"), ("job-04", "Broken glass make-safe: safety film applied to hold the glass together"),
+           ("svc-waterproofing", "Membrane and flashing tape around an opening", "40% 14%"), ("g-walkways", "Walkway & facade works"), ("job-10", "CBD facade repairs")],
+  faq=[
+   ("Can facade repairs be done without scaffold?", "Most can. We carry out render repairs, sealing, panel and glass work from ropes."),
+   ("Do you repair render on apartment buildings?", "Yes, including slab edge render repairs, by rope access."),
+   ("Can you make broken facade glass safe?", "Yes. We apply safety film to hold broken glass together until it's replaced."),
+   ("Where do you work?", AREA_SENTENCE),
+  ]),
+ dict(slug="shopping-centre-leak-repairs", parent="leak-detection", nav="Shopping centre leak repairs",
+  title="Shopping Centre Leak Repairs Melbourne — Skylights, Domes & Roofs | Abseal",
+  desc="Leak repairs for Melbourne shopping centres and retail buildings: skylights, glass domes, atriums, roofs and box gutters, found and fixed by rope access with minimal disruption to trading.",
+  eyebrow="Retail & shopping centres · Melbourne & Victoria",
+  h1="Shopping centre <em>leak</em> repairs",
+  lead="Shopping centres have acres of roof, glass and gutters over busy public spaces, and a leak over a food court or shopfront can't wait. We find it and fix it with minimal disruption to trading.",
+  img=("chad-recaulk", "Two Abseal technicians on ropes recaulking a large sloped skylight at Chadstone Shopping Centre", "50% 45%"),
+  body="""
+<h2>Where shopping centres leak</h2>
+<ul class="ticks">
+  <li><b>Skylights and barrel vaults</b>: sealant along glazing bars breaks down in the sun.</li>
+  <li><b>Glass domes and atriums</b> over malls, food courts and cinema foyers.</li>
+  <li><b>Box gutters and sumps</b> overloaded in heavy rain.</li>
+  <li><b>Roof penetrations and flashings</b> around plant and services.</li>
+  <li><b>Membrane roofs</b> on flat and podium areas.</li>
+</ul>
+<h2>Working around trade</h2>
+<ul class="ticks">
+  <li><b>Rope access</b> over glass and roofs, so there's no scaffold through the mall.</li>
+  <li><b>Exclusion zones</b> set up below when we work over public areas.</li>
+  <li><b>Night works</b> where the space below can't be closed during trading.</li>
+  <li><b>Clear reporting</b> for centre management, with photos and a scope.</li>
+</ul>
+<h2>Centres we've worked on</h2>
+<ul class="ticks">
+  <li><a href="/projects/northland-shopping-centre">Northland Shopping Centre</a>: glass dome leak traced to a missing top section and waterproofed, plus anchors installed and certified for the food court glazing.</li>
+  <li><b>Chadstone Shopping Centre</b>: skylight and barrel-vault recaulking on ropes.</li>
+  <li><b>Melbourne Central</b>: night works in the tower atrium.</li>
+</ul>
+<p>Related: <a href="/atrium-leak-repairs">glass atrium leaks</a>, <a href="/skylight-leak-repairs">skylight leaks</a> and <a href="/roof-leak-repairs">roof leaks</a>.</p>
+""",
+  gallery=[("chad-barrel", "Chadstone: barrel-vault skylight leak repairs"), ("nland-cap-done", "Northland: glass dome cover waterproofed", "50% 45%", "Abseal technician beside the new membrane cover on the Northland glass dome"),
+           ("job-03", "Melbourne Central tower atrium: night works"), ("chad-caulk-bar", "Chadstone: glazing bar re-seal"), ("nland-pull-test", "Northland: pull testing new anchors", "50% 45%", "Hydraulic anchor tester pull testing a new anchor at Northland")],
+  faq=[
+   ("Can you fix shopping centre leaks without closing the area below?", "Usually. We set up exclusion zones below and can work at night when an area can't be closed during trading."),
+   ("Do you work on skylights and glass domes?", "Yes. We've repaired skylights and domes at Chadstone and Northland among others."),
+   ("Can you install anchors for other contractors?", "Yes. At Northland we installed and certified anchors so tinting contractors could work on the food court glazing."),
+   ("Where do you work?", AREA_SENTENCE),
+  ]),
+ dict(slug="torch-on-membrane-waterproofing", parent="waterproofing", nav="Torch-on membranes",
+  title="Torch-On Membrane Waterproofing Melbourne — Roofs & Podiums | Abseal",
+  desc="Torch-on (APP bitumen sheet) membrane waterproofing for Melbourne flat roofs, podiums, balconies and box gutters, installed by Abseal's own crew using the Pasco system.",
+  eyebrow="Torch-on membranes · Melbourne & Victoria",
+  h1="Torch-on membrane <em>waterproofing</em>",
+  lead="Torch-on membrane is a tough, proven waterproofing system for flat roofs and podiums. Our own in-house crew installs it, using the Pasco system, so you're not relying on a subcontractor you've never met.",
+  img=("job-05", "Abseal crew carrying out roof works on a large stadium roof", "50% 40%"),
+  body="""
+<h2>Where torch-on works best</h2>
+<ul class="ticks">
+  <li>Flat concrete roofs and roof decks</li>
+  <li>Podiums and planter boxes</li>
+  <li>Box gutters and roof junctions</li>
+  <li>Balconies and terraces under a protective finish</li>
+</ul>
+<h2>Our installation</h2>
+<ul class="ticks">
+  <li><b>In-house crew</b>: installed by Abseal's own team, not subbed out.</li>
+  <li><b>Pasco system</b>: APP bitumen sheet membrane and matching accessories.</li>
+  <li><b>Preparation</b>: substrate cleaned, repaired and primed before the membrane goes down.</li>
+  <li><b>Details done right</b>: upturns, outlets, penetrations and laps, which is where most membranes fail.</li>
+</ul>
+<h2>Fixing leaking membranes</h2>
+<p>Many roof leaks come from old membranes failing at laps, upturns and outlets. We investigate first, then repair the failed area or replace the membrane, whichever makes sense for the roof. As leak specialists, we'd rather fix the cause than patch the symptom.</p>
+<p>More on <a href="/waterproofing">waterproofing</a>, <a href="/roof-leak-repairs">roof leak repairs</a> and <a href="/balcony-leak-repairs">balcony leaks</a>.</p>
+""",
+  gallery=[("job-05", "AAMI Park roof works"), ("svc-waterproofing", "Membrane and flashing tape around an opening", "40% 14%"), ("job-07", "AAMI Park canopy")],
+  faq=[
+   ("What is a torch-on membrane?", "A bitumen sheet membrane that's heated with a torch so it bonds to the substrate and to itself at the laps, forming a tough waterproof layer."),
+   ("Do you install torch-on yourselves?", "Yes. Our own crew installs torch-on membranes, using the Pasco system."),
+   ("Can you repair an existing torch-on roof?", "Yes. We find where it's failing, often at laps, upturns or outlets, and repair or replace it."),
+   ("Where do you work?", AREA_SENTENCE),
+  ]),
  dict(slug="strata-services", parent=None, nav="For strata managers",
   title="Strata Building Maintenance & Leak Repairs Melbourne | Abseal",
   desc="Rope access leak detection, glass replacement, facade repairs and anchor certification for strata managers and owners corporations across Melbourne — clear reports committees can approve.",
@@ -746,10 +987,10 @@ GUIDES = [
    ("Can contractors use anchors that are out of date?", "They shouldn't. If the tag shows the last inspection was more than 12 months ago, the anchor should be reinspected before it's used."),
   ]),
  dict(slug="guides/why-is-my-window-leaking", nav="Why is my window leaking?",
-  title="Why Is My Window Leaking? Common Causes in Apartments & Offices | Abseal",
+  title="Why Is My Window Leaking When It Rains? Causes in Apartments & Offices | Abseal",
   desc="Why windows leak in multi-level buildings — failed sealant, glazing seals, frame joints, sills and drainage — what to check, and when to call in a specialist. A guide from Abseal Pty Ltd.",
   h1="Why is my window <em>leaking</em>?",
-  lead="The common causes of window leaks in apartments and commercial buildings — and how to find the real one.",
+  lead="Why windows leak in rain, and especially in heavy or wind-driven rain, in apartments and commercial buildings, and how to find the real cause.",
   img=("job-12", "Abseal technicians on ropes working on a curtain wall", "50% 35%"),
   related=["window-leak-repairs", "leak-detection", "glass-replacement"],
   body="""
