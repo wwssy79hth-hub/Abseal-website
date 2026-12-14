@@ -85,6 +85,8 @@ SERVICES = [
   <li><b>Rectify &amp; guarantee</b> — we repair it with the correct products and methods, and we guarantee our work and workmanship.</li>
   <li><b>Report</b> — clear findings and photos for strata committees, building managers and owners.</li>
 </ul>
+<h2>Leak rectification that stops the leak for good</h2>
+<p>Patching where the water shows up rarely stops a leak. Rectification means fixing the actual point of entry with the right product and method for that detail, whether that's a failed sealant joint, a perished gasket, a flashing or a membrane. That's how we stop leaks that have come back after other repairs.</p>
 <h2>Where leaks usually come from</h2>
 <ul class="ticks">
   <li>Windows, glazing seals and gaskets</li>
@@ -772,6 +774,7 @@ TOPICS = [
   <li><a href="/leak-detection">Leak detection and repairs</a></li>
   <li><a href="/glass-replacement">Glass replacement</a> and glass make-safe</li>
   <li><a href="/facade-repairs">Facade repairs</a> and panel works</li>
+  <li><a href="/facade-maintenance">Facade maintenance</a> programs</li>
   <li><a href="/gutter-leak-repairs">Box gutters</a>, flashings and downpipes</li>
   <li><a href="/anchor-point-installation">Anchor installation</a> and certification</li>
 </ul>
@@ -818,7 +821,7 @@ TOPICS = [
 <h2>Repairs that stop the next leak</h2>
 <p>A lot of facade damage starts with water. We look at why the render cracked or the panel moved, not just at the patch, and we seal the building envelope as part of the repair.</p>
 <h2>For strata and building managers</h2>
-<p>You get photos and a clear scope before we start and after we finish, and we guarantee our work and workmanship. See <a href="/strata-services">our work for strata managers</a>, <a href="/expansion-joint-sealing">expansion joint sealing</a> and <a href="/abseiling-building-maintenance">abseiling &amp; building maintenance</a>.</p>
+<p>You get photos and a clear scope before we start and after we finish, and we guarantee our work and workmanship. See <a href="/strata-services">our work for strata managers</a>, <a href="/facade-maintenance">ongoing facade maintenance</a>, <a href="/expansion-joint-sealing">expansion joint sealing</a> and <a href="/abseiling-building-maintenance">abseiling &amp; building maintenance</a>.</p>
 """,
   gallery=[("ra-site-fixing", "Fixing at height on a building site", "50% 40%", "Abseal technician on ropes fixing into the edge of a building under construction"),
            ("g-colour-block", "Kubix Apartments: composite panel install & caulking"), ("job-04", "Broken glass make-safe: safety film applied to hold the glass together"),
@@ -827,6 +830,40 @@ TOPICS = [
    ("Can facade repairs be done without scaffold?", "Most can. We carry out render repairs, sealing, panel and glass work from ropes."),
    ("Do you repair render on apartment buildings?", "Yes, including slab edge render repairs, by rope access."),
    ("Can you make broken facade glass safe?", "Yes. We apply safety film to hold broken glass together until it's replaced."),
+   ("Where do you work?", AREA_SENTENCE),
+  ]),
+ dict(slug="facade-maintenance", parent="rope-access", nav="Facade maintenance",
+  title="Facade Maintenance Melbourne — Rope Access, No Scaffold | Abseal",
+  desc="Facade maintenance for Melbourne apartment and commercial buildings: sealant and caulking renewal, leak prevention, glazing checks, gutters and anchors, carried out by rope access without scaffold.",
+  eyebrow="Facade maintenance · Melbourne & Victoria",
+  h1="Facade <em>maintenance</em>, Melbourne",
+  lead="Most facade problems start small: a sealant joint that's split, a gasket that's shrunk, a gutter that's blocked. Keeping on top of them is far cheaper than fixing the water damage later, and on a multi-level building rope access is usually the most practical way to do it.",
+  img=("ra-cbd-curtain-wall", "Abseal technician on ropes maintaining the curtain wall of a Melbourne CBD building", "50% 45%"),
+  body="""
+<h2>What facade maintenance covers</h2>
+<ul class="ticks">
+  <li><b>Sealant and caulking renewal</b>: window perimeters, panel joints and <a href="/expansion-joint-sealing">expansion joints</a> cut out and resealed before they fail.</li>
+  <li><b>Glazing</b>: seals, gaskets and cracked or failed units checked, with <a href="/glass-replacement">glass replacement</a> through our partners.</li>
+  <li><b>Leak prevention</b>: weak points found and fixed before water reaches the inside. See <a href="/leak-detection">leak detection</a>.</li>
+  <li><b>Render, panels and cladding</b>: small defects repaired early. See <a href="/facade-repairs">facade repairs</a>.</li>
+  <li><b>Gutters, flashings and downpipes</b> on the face and edge of the building.</li>
+  <li><b>Roof anchors</b>: inspected, tested and certified so the facade can be safely accessed. See <a href="/height-safety">height safety</a>.</li>
+</ul>
+<h2>Why sealants need maintaining</h2>
+<p>Sealants age. UV, heat and building movement break them down over time, and a joint that has hardened, cracked or pulled away from its edges will let water in. Choosing the right replacement matters too: a low modulus sealant for joints that move, a UV-stable one for exposed elevations, a structural sealant where it holds glass in place. Getting it wrong is a costly mistake for the building envelope, which is why our technicians are trained in sealants and caulking before they're trained on ropes.</p>
+<h2>Planned or as needed</h2>
+<p>We do one-off maintenance visits and ongoing programs for owners corporations, facility managers and building owners. You get photos and a clear scope before work starts, and we guarantee our work and workmanship. No job too big or too small.</p>
+<p>More on <a href="/rope-access">rope access</a>, <a href="/abseiling-building-maintenance">abseiling &amp; building maintenance</a> and <a href="/strata-services">our work for strata managers</a>.</p>
+""",
+  gallery=[("ra-parapet-caulk", "Recaulking a parapet joint on ropes", "50% 45%", "Abseal technician on ropes recaulking a joint at the parapet of a building"),
+           ("ra-facade-joint-park", "Facade joint sealing", "50% 45%", "Abseal technician on ropes sealing a vertical facade joint"),
+           ("stk-gutter-ropes", "Box gutter works on ropes, 541 St Kilda Rd"),
+           ("anchor-tag", "Roof anchor inspected and tagged"),
+           ("job-10", "CBD facade repairs")],
+  faq=[
+   ("How often should facade sealants be checked?", "It depends on the building, the sealant and how exposed the elevation is. Many sealants last well over a decade, but exposed joints can fail sooner. Regular inspections catch failing joints before they leak."),
+   ("Can facade maintenance be done without scaffold?", "Usually, yes. We carry out most facade maintenance by rope access, which is quicker to set up and causes less disruption than scaffold or an EWP."),
+   ("Do you provide reports for owners corporations?", "Yes. We provide photos, findings and a clear written scope that strata managers and committees can act on."),
    ("Where do you work?", AREA_SENTENCE),
   ]),
  dict(slug="shopping-centre-leak-repairs", parent="leak-detection", nav="Shopping centre leak repairs",
